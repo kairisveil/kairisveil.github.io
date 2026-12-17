@@ -1,0 +1,1554 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kairis Veil｜官方網站</title>
+<meta name="description" content="Kairis Veil 官方網站。由 Annie、Reina、Liora、Kael 與 Yoshiki 以英文、日文與華語演唱，不限定曲風、像電影一樣說故事的音樂企劃。可在 TuneCore 與 YouTube 收聽。">
+<meta name="theme-color" content="#0b0908">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kairis Veil">
+<meta property="og:title" content="Kairis Veil | Official Website">
+<meta property="og:description" content="Every voice carries a story. Songs in English, Japanese and Mandarin by Kairis Veil.">
+<meta property="og:url" content="https://kairisveil.github.io/">
+<meta property="og:image" content="https://kairisveil.github.io/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kairis Veil">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kairis Veil | Official Website">
+<meta name="twitter:description" content="Every voice carries a story. Songs in English, Japanese and Mandarin by Kairis Veil.">
+<meta name="twitter:image" content="https://kairisveil.github.io/img/og-image.jpg">
+<link rel="canonical" href="https://kairisveil.github.io/">
+<link rel="alternate" hreflang="zh-Hant" href="https://kairisveil.github.io/?lang=zh">
+<link rel="alternate" hreflang="ja" href="https://kairisveil.github.io/?lang=ja">
+<link rel="alternate" hreflang="en" href="https://kairisveil.github.io/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://kairisveil.github.io/">
+<link rel="icon" href="img/logo-kv.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="img/logo-kv.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@300;400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+JP:wght@500;600&family=Noto+Serif+TC:wght@500;600&display=swap">
+<style>
+/* Layout: a black proscenium. Wordmark and a three-cover triptych open the page, each vocalist gets a full-width band tinted in her own colour, story leads and official links follow as quiet text sections. */
+:root {
+  --ink: #0b0908;
+  --ink-2: #14100d;
+  --ink-a: rgba(11, 9, 8, 0.92);
+  --line: #2c241b;
+  --pearl: #ece4d6;
+  --mute: #a89d8b;
+  --gold: #c9a96b;
+  --gold-hi: #ead7a4;
+  --gold-lo: #8c7440;
+  --reina: #a9bff0;
+  --liora: #e03a52;
+  --annie: #c9a96b;
+  --kael: #9aa3ad;
+  --kael-lo: #4a525b;
+  --yoshiki: #7189cc;
+  --yoshiki-base: #223a70;
+  --velvet-a: #3a1119;
+  --velvet-b: #1c070b;
+  --f-display: 'Cormorant Garamond', 'Noto Serif TC', 'Noto Serif JP', serif;
+  --f-body: 'Jost', 'Noto Sans TC', 'Noto Sans JP', system-ui, sans-serif;
+  color-scheme: dark;
+}
+:root:lang(ja) {
+  --f-display: 'Cormorant Garamond', 'Noto Serif JP', 'Noto Serif TC', serif;
+  --f-body: 'Jost', 'Noto Sans JP', 'Noto Sans TC', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--pearl);
+  font-family: var(--f-body);
+  font-size: 16px;
+  line-height: 1.75;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  background: var(--ink);
+  z-index: 30;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 3px; }
+section[id], article[id] { scroll-margin-top: 104px; }
+
+.wrap {
+  width: 100%;
+  max-width: 1160px;
+  margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.label, .mini {
+  font-size: 0.72rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.label { color: var(--gold); }
+.mini { color: var(--mute); }
+h2.title {
+  font-family: var(--f-display);
+  font-weight: 500;
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.sub-line { margin-top: 14px; max-width: 38em; color: var(--mute); }
+
+/* ---------- header ---------- */
+.site {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 20;
+  background: var(--ink-a);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.site .wrap {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "brand lang" "nav nav";
+  align-items: center;
+  column-gap: 16px;
+  padding-block: 10px 6px;
+}
+.brand {
+  grid-area: brand;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.78rem;
+  letter-spacing: 0.34em;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.brand img { width: 32px; height: auto; flex: none; mix-blend-mode: screen; }
+.nav {
+  grid-area: nav;
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-block: 6px;
+}
+.nav::-webkit-scrollbar { display: none; }
+.nav a {
+  white-space: nowrap;
+  font-size: 0.86rem;
+  letter-spacing: 0.08em;
+  color: var(--mute);
+  transition: color 0.2s;
+}
+.nav a:hover { color: var(--gold-hi); }
+.lang { grid-area: lang; display: flex; gap: 2px; }
+.lang button {
+  font: inherit;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: var(--mute);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+.lang button[aria-pressed="true"] { color: var(--gold-hi); border-bottom-color: var(--gold); }
+.lang button:hover { color: var(--pearl); }
+@media (min-width: 860px) {
+  .site .wrap {
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "brand nav lang";
+    padding-block: 8px;
+  }
+  .nav { justify-content: center; }
+}
+
+/* ---------- hero ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(44px, 8vw, 96px) clamp(56px, 8vw, 104px);
+  background:
+    radial-gradient(60% 55% at 78% 38%, #2b1d10 0%, transparent 70%),
+    radial-gradient(50% 50% at 8% 90%, #1d0a0e 0%, transparent 70%),
+    var(--ink);
+}
+.curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: clamp(28px, 7vw, 110px);
+  pointer-events: none;
+  background: repeating-linear-gradient(90deg, var(--velvet-a) 0 9px, var(--velvet-b) 9px 20px, #2a0c12 20px 28px);
+}
+.curtain.l { left: 0; -webkit-mask-image: linear-gradient(90deg, #000 35%, transparent); mask-image: linear-gradient(90deg, #000 35%, transparent); }
+.curtain.r { right: 0; -webkit-mask-image: linear-gradient(270deg, #000 35%, transparent); mask-image: linear-gradient(270deg, #000 35%, transparent); }
+.hero-grid {
+  position: relative;
+  display: grid;
+  gap: clamp(36px, 6vw, 72px);
+  align-items: center;
+}
+@media (min-width: 920px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); }
+}
+.hero-copy { min-width: 0; }
+.eyebrow { margin-bottom: 14px; letter-spacing: 0.18em; }
+.wordmark {
+  font-family: var(--f-display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(3.2rem, 12vw, 6.8rem);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--gold);
+  background: linear-gradient(100deg, var(--gold-lo) 0%, var(--gold) 28%, var(--gold-hi) 46%, var(--gold) 64%, var(--gold-lo) 100%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: sheen 9s ease-in-out infinite alternate;
+  padding-bottom: 0.08em;
+}
+@keyframes sheen { from { background-position: 0% 0; } to { background-position: 100% 0; } }
+.wordmark { background: none; animation: none; padding: 0; line-height: 0; }
+.wordmark img { width: 100%; max-width: 460px; height: auto; mix-blend-mode: screen; margin-left: clamp(-24px, -3vw, 0px); }
+.tagline {
+  margin-top: 22px;
+  font-family: var(--f-display);
+  font-size: clamp(1.45rem, 3.4vw, 1.95rem);
+  line-height: 1.3;
+  color: var(--pearl);
+}
+.lead { margin-top: 16px; max-width: 34em; color: var(--mute); }
+.cta { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
+.btn {
+  display: inline-block;
+  font: inherit;
+  font-size: 0.88rem;
+  letter-spacing: 0.1em;
+  padding: 12px 22px;
+  border: 1px solid var(--gold-lo);
+  color: var(--gold-hi);
+  background: none;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.btn:hover { border-color: var(--gold); background: #1c1710; }
+.btn.primary { background: var(--gold); border-color: var(--gold); color: #17110a; font-weight: 500; }
+.btn.primary:hover { background: var(--gold-hi); border-color: var(--gold-hi); }
+.btn.small { padding: 8px 16px; font-size: 0.8rem; }
+.social { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 0.84rem; letter-spacing: 0.08em; color: var(--mute); }
+.social a { transition: color 0.2s; }
+.social a:hover { color: var(--gold-hi); }
+
+.triptych {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 1.8vw, 18px);
+  align-items: start;
+}
+.triptych a { display: block; }
+.triptych img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top;
+  outline: 1px solid var(--line);
+  transition: outline-color 0.25s, filter 0.25s;
+}
+.triptych a:hover img { outline-color: var(--gold); filter: brightness(1.08); }
+.triptych .cap {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--pearl);
+  font-weight: 500;
+}
+
+/* ---------- about ---------- */
+.about { padding-block: clamp(56px, 9vw, 112px); border-top: 1px solid var(--line); }
+.about-grid { display: grid; gap: clamp(32px, 6vw, 80px); }
+@media (min-width: 860px) { .about-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); } }
+.about .title { margin-top: 12px; }
+.about-tag {
+  margin-top: 18px;
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  color: var(--gold-hi);
+}
+.about p.body { margin-top: 18px; max-width: 36em; color: #cfc6b6; }
+.about p.ai { margin-top: 22px; max-width: 36em; color: var(--mute); font-size: 0.92rem; padding-top: 18px; border-top: 1px solid var(--line); }
+.principles li { padding-block: 20px; border-bottom: 1px solid var(--line); }
+.principles li:first-child { border-top: 1px solid var(--line); }
+.principles h3 {
+  font-family: var(--f-display);
+  font-weight: 500;
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  line-height: 1.2;
+}
+.principles p { margin-top: 6px; color: #cfc6b6; max-width: 34em; }
+
+/* ---------- vocalists ---------- */
+.voc-head { padding-block: clamp(48px, 8vw, 88px) clamp(28px, 4vw, 44px); border-top: 1px solid var(--line); }
+.voc-head .title { margin-top: 12px; }
+.voice { padding-block: clamp(44px, 7vw, 88px); background: var(--bg-band, var(--ink)); }
+.v-reina { --acc: var(--reina); --bg-band: linear-gradient(160deg, #0f1d44 0%, #0a1126 62%, var(--ink) 100%); }
+.v-liora { --acc: var(--liora); --bg-band: linear-gradient(200deg, #2d0b12 0%, #170608 58%, var(--ink) 100%); }
+.v-kael { --acc: var(--kael); --bg-band: linear-gradient(200deg, #1b1f25 0%, #0e1013 58%, var(--ink) 100%); }
+.v-yoshiki { --acc: var(--yoshiki); --bg-band: linear-gradient(160deg, #0d1a3a 0%, #080f22 62%, var(--ink) 100%); }
+.sw.grey { background: var(--kael); }
+.sw.navy { background: var(--yoshiki); box-shadow: 0 0 0 1px var(--yoshiki-base); }
+.v-annie { --acc: var(--annie); --bg-band: radial-gradient(70% 80% at 85% 20%, #1f1810 0%, var(--ink) 70%); }
+.voice-grid {
+  display: grid;
+  gap: clamp(26px, 5vw, 72px);
+  align-items: start;
+}
+@media (min-width: 840px) {
+  .voice-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .voice.flip .voice-fig { order: 2; }
+  .voice-fig { position: sticky; top: 120px; }
+}
+.voice-fig img {
+  width: 100%;
+  max-width: 480px;
+  margin-inline: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top;
+  outline: 1px solid color-mix(in srgb, var(--acc) 35%, transparent);
+  box-shadow: 0 24px 70px -28px color-mix(in srgb, var(--acc) 55%, transparent);
+}
+.voice-info { min-width: 0; }
+.role { color: var(--acc); }
+.voice h3 {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 18px;
+  font-family: var(--f-display);
+  font-weight: 500;
+  font-size: clamp(2.6rem, 7vw, 4.4rem);
+  line-height: 1.05;
+}
+.voice h3 .cjk { font-size: 0.5em; color: var(--acc); letter-spacing: 0.12em; }
+.quote {
+  margin-top: 18px;
+  max-width: 24em;
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: clamp(1.2rem, 2.6vw, 1.5rem);
+  line-height: 1.5;
+  color: var(--pearl);
+}
+.quote:lang(ja) { font-family: 'Cormorant Garamond', 'Noto Serif JP', serif; }
+.quote:lang(zh-Hant) { font-family: 'Cormorant Garamond', 'Noto Serif TC', serif; }
+.facts { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px 32px; }
+.facts div { min-width: 0; }
+.facts dt { font-size: 0.7rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--mute); }
+.facts dd { margin-top: 2px; color: var(--acc); font-weight: 500; display: flex; align-items: center; gap: 8px; }
+.sw { width: 11px; height: 11px; border-radius: 50%; display: inline-block; flex: none; }
+.sw.white { background: #f1ebe0; }
+.sw.red { background: #c2344b; }
+.sw.black { background: #0b0908; box-shadow: 0 0 0 1px var(--gold); }
+.voice p.desc { margin-top: 20px; max-width: 34em; color: #d3cabb; }
+.voice p.desc.arc { margin-top: 14px; color: var(--mute); }
+.arc .mini { display: block; margin-bottom: 2px; }
+.tags { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  padding: 3px 12px;
+  border: 1px solid color-mix(in srgb, var(--acc, var(--gold)) 42%, transparent);
+  color: var(--acc, var(--gold-hi));
+  border-radius: 999px;
+}
+.rep { margin-top: 24px; }
+.rep ul { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.rep a {
+  color: var(--acc);
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid color-mix(in srgb, var(--acc) 45%, transparent);
+  padding-bottom: 1px;
+}
+.rep a:hover { border-bottom-color: var(--acc); }
+.rep .soon { margin-top: 6px; color: var(--mute); font-size: 0.9rem; }
+
+
+.more { margin-top: 26px; border-top: 1px solid color-mix(in srgb, var(--acc) 30%, transparent); }
+.more summary {
+  list-style: none;
+  cursor: pointer;
+  padding-block: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--acc);
+  font-size: 0.8rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after { content: "+"; font-size: 1.3rem; line-height: 1; letter-spacing: 0; }
+.more[open] summary::after { content: "\2212"; }
+.more-body { padding-bottom: 6px; }
+.more .core {
+  font-family: var(--f-display);
+  font-size: clamp(1.15rem, 2.4vw, 1.4rem);
+  line-height: 1.55;
+  color: var(--pearl);
+  max-width: 28em;
+}
+.pair { margin-top: 18px; display: grid; gap: 14px 28px; }
+@media (min-width: 560px) { .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pair dt { font-size: 0.7rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--mute); }
+.pair dd { margin-top: 2px; color: #d3cabb; font-size: 0.94rem; }
+.more .blk { margin-top: 18px; }
+.more .blk .tags { margin-top: 6px; }
+
+/* ---------- story leads ---------- */
+.leads { padding-block: clamp(56px, 9vw, 104px); border-top: 1px solid var(--line); background: var(--ink-2); --acc: var(--gold); }
+.leads .title { margin-top: 12px; max-width: 18em; }
+.lead-grid { margin-top: 36px; display: grid; gap: 40px clamp(28px, 6vw, 80px); }
+@media (min-width: 860px) { .lead-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.lead-card { border-top: 1px solid var(--gold-lo); padding-top: 22px; min-width: 0; }
+.lead-card h3 {
+  margin-top: 4px;
+  font-family: var(--f-display);
+  font-weight: 500;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  line-height: 1.1;
+}
+.lead-card p.role { margin-top: 2px; color: var(--acc); }
+.lead-kael { --acc: var(--kael); border-top-color: var(--kael); background: linear-gradient(180deg, rgba(154, 163, 173, 0.10), transparent 40%); }
+.lead-yoshiki { --acc: var(--yoshiki); border-top-color: var(--yoshiki); background: linear-gradient(180deg, rgba(34, 58, 112, 0.30), transparent 40%); }
+.lead-kael .lead-photo { outline-color: var(--kael-lo); }
+.lead-yoshiki .lead-photo { outline-color: var(--yoshiki-base); }
+.lead-photo { width: 100%; max-width: 300px; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; outline: 1px solid var(--line); margin-bottom: 18px; }
+.lead-card p { margin-top: 14px; color: #d3cabb; max-width: 32em; }
+.lead-card p.mute { color: var(--mute); }
+.leads .note { margin-top: 36px; max-width: 40em; color: var(--mute); font-size: 0.92rem; }
+
+/* ---------- works ---------- */
+.works { padding-block: clamp(56px, 9vw, 112px); border-top: 1px solid var(--line); }
+.works .title { margin-top: 12px; max-width: 20em; }
+.programme { margin-top: 32px; border-top: 1px solid var(--line); }
+.work {
+  display: grid;
+  gap: 14px 40px;
+  padding-block: 26px;
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+}
+@media (min-width: 760px) { .work { grid-template-columns: minmax(0, 1fr) 17rem; } }
+.work-title {
+  font-family: var(--f-display);
+  font-weight: 500;
+  font-size: clamp(1.8rem, 4.4vw, 2.7rem);
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+.work-meta { display: flex; flex-direction: column; gap: 2px; font-size: 0.88rem; color: var(--mute); min-width: 0; }
+@media (min-width: 760px) { .work-meta { align-items: flex-end; text-align: right; } }
+.who { display: inline-flex; align-items: center; gap: 9px; color: var(--pearl); font-weight: 500; letter-spacing: 0.06em; }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.dot-annie { background: var(--annie); }
+.dot-reina { background: var(--reina); }
+.dot-kv { background: var(--gold-lo); }
+.listen {
+  margin-top: 8px;
+  color: var(--gold-hi);
+  border-bottom: 1px solid var(--gold-lo);
+  padding-bottom: 2px;
+  letter-spacing: 0.06em;
+}
+.listen:hover { border-bottom-color: var(--gold-hi); }
+.works .foot-note { margin-top: 18px; color: var(--mute); font-size: 0.86rem; }
+
+
+/* ---------- releases ---------- */
+.dot-liora { background: var(--liora); }
+.latest { margin-top: 40px; display: grid; gap: 22px clamp(24px, 5vw, 56px); align-items: center; padding: clamp(18px, 3vw, 28px); border: 1px solid var(--line); background: linear-gradient(135deg, #1b1410 0%, var(--ink-2) 70%); }
+@media (min-width: 720px) { .latest { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); } }
+.latest-cv { display: block; }
+.latest-cv img, .rel .cv img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; outline: 1px solid var(--line); transition: outline-color 0.25s, filter 0.25s; }
+.latest-cv:hover img, .rel .cv:hover img { outline-color: var(--gold); filter: brightness(1.07); }
+.latest-title { margin-top: 6px; font-family: var(--f-display); font-weight: 500; font-size: clamp(2.2rem, 5.6vw, 3.6rem); line-height: 1.08; }
+.latest-desc { margin-top: 14px; max-width: 30em; color: #d3cabb; }
+.rel-meta { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; font-size: 0.86rem; color: var(--mute); }
+.rel-meta .sep { opacity: 0.5; }
+.rel-actions { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.pill { display: inline-block; font-size: 0.8rem; letter-spacing: 0.06em; line-height: 1; padding: 11px 15px; border: 1px solid var(--gold-lo); color: var(--gold-hi); border-radius: 999px; transition: background 0.2s, border-color 0.2s, color 0.2s; }
+.pill:hover { border-color: var(--gold); background: #1c1710; }
+.pill.tc { background: var(--gold); border-color: var(--gold); color: #17110a; font-weight: 500; }
+.pill.tc:hover { background: var(--gold-hi); border-color: var(--gold-hi); }
+.pill.yt { border-color: #8a4a50; color: #f0c9ce; }
+.pill.yt:hover { border-color: #d2616d; background: #231214; }
+.pill.big { padding: 14px 20px; font-size: 0.9rem; }
+.rel .sub { font-size: 0.8rem; letter-spacing: 0.05em; color: var(--mute); border-bottom: 1px solid var(--line); padding-bottom: 1px; }
+.rel .sub:hover { color: var(--pearl); border-bottom-color: var(--mute); }
+.filters { margin-top: 44px; display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button { font: inherit; font-size: 0.82rem; letter-spacing: 0.1em; padding: 8px 16px; background: none; color: var(--mute); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; transition: color 0.2s, border-color 0.2s; }
+.filters button:hover { color: var(--pearl); border-color: var(--mute); }
+.filters button[aria-pressed="true"] { color: #17110a; background: var(--gold); border-color: var(--gold); font-weight: 500; }
+.rel-grid { margin-top: 24px; display: grid; gap: 34px 22px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+.rel[hidden] { display: none; }
+.rel-title { margin-top: 14px; font-family: var(--f-display); font-weight: 500; font-size: 1.55rem; line-height: 1.18; overflow-wrap: anywhere; }
+.rel-body .rel-meta { margin-top: 4px; }
+.rel-body .rel-actions { margin-top: 14px; }
+
+/* ---------- links ---------- */
+.links { padding-block: clamp(56px, 9vw, 104px); border-top: 1px solid var(--line); background: var(--ink-2); }
+.links .title { margin-top: 12px; }
+.link-group { margin-top: 36px; }
+.link-group > .mini { display: block; padding-bottom: 10px; border-bottom: 1px solid var(--gold-lo); }
+.linkrow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 20px;
+  align-items: center;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--line);
+  transition: background 0.2s;
+}
+.linkrow:hover { background: #1a1511; }
+.linkrow .ln { font-family: var(--f-display); font-size: 1.5rem; line-height: 1.2; overflow-wrap: anywhere; }
+.linkrow .ld { color: var(--mute); font-size: 0.88rem; grid-column: 1; }
+.linkrow .arr { grid-row: 1 / span 2; grid-column: 2; color: var(--gold); font-size: 1.1rem; }
+
+/* ---------- contact ---------- */
+.contact { padding-block: clamp(56px, 9vw, 112px); border-top: 1px solid var(--line); }
+.contact-grid { display: grid; gap: clamp(28px, 6vw, 72px); }
+@media (min-width: 860px) { .contact-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); } }
+.contact .title { margin-top: 12px; max-width: 14em; }
+.contact p.lead2 { margin-top: 18px; color: #cfc6b6; max-width: 32em; }
+.contact p.how { margin-top: 12px; color: var(--mute); max-width: 32em; font-size: 0.94rem; }
+.mailbox { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); }
+.mailbox .addr { margin-top: 4px; font-family: var(--f-display); font-size: clamp(1.4rem, 4vw, 1.9rem); color: var(--gold-hi); overflow-wrap: anywhere; user-select: all; }
+.mailbox .row { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.credits { margin-top: 26px; color: var(--mute); font-size: 0.86rem; }
+.composer h3 { font-family: var(--f-display); font-weight: 500; font-size: 1.6rem; line-height: 1.2; }
+.composer .cnote { margin-top: 4px; color: var(--mute); font-size: 0.9rem; }
+form { margin-top: 20px; display: grid; gap: 16px; min-width: 0; }
+.field { display: grid; gap: 6px; min-width: 0; }
+.field label { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); }
+.field input, .field select, .field textarea {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--pearl);
+  background: var(--ink-2);
+  border: 1px solid var(--line);
+  padding: 11px 13px;
+  width: 100%;
+  min-width: 0;
+  border-radius: 0;
+}
+.field textarea { resize: vertical; line-height: 1.6; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--gold); }
+.field input::placeholder, .field textarea::placeholder { color: #756b5b; }
+.out textarea { background: #0e0b09; color: #d3cabb; font-size: 0.92rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.status { font-size: 0.86rem; color: var(--gold-hi); }
+.hint { color: var(--mute); font-size: 0.82rem; }
+
+footer { border-top: 1px solid var(--line); padding-block: 34px max(34px, env(safe-area-inset-bottom, 0px)); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; font-size: 0.82rem; color: var(--mute); }
+footer .brand { color: var(--pearl); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .wordmark { animation: none; }
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Kairis Veil">
+      <img src="img/logo-kv.jpg" width="240" height="251" alt="">
+      Kairis Veil
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about" data-i18n="nav_about">企劃</a>
+      <a href="#vocalists" data-i18n="nav_voc">成員</a>
+      <a href="#works" data-i18n="nav_works">作品</a>
+      <a href="#links" data-i18n="nav_links">官方連結</a>
+      <a href="#contact" data-i18n="nav_contact">聯絡</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+      <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="curtain l" aria-hidden="true"></div>
+    <div class="curtain r" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="label eyebrow">Multilingual · Multi-genre · Kairis Veil Records · Established 2026</p>
+        <h1 class="wordmark"><img src="img/logo-wordmark.jpg" width="1000" height="920" alt="Kairis Veil"></h1>
+        <p class="tagline">Every voice carries a story.</p>
+        <p class="lead" data-i18n="hero_lead">Kairis Veil 以三種語言、多位歌者，唱沉靜的抒情，也唱舞曲，不被單一曲風限定。每首歌都有自己的場景與人生，在聲音與影像之間留下重量。</p>
+        <div class="cta">
+          <a class="btn primary" href="#works" data-i18n="cta_works">進入作品世界</a>
+          <a class="btn" href="#vocalists" data-i18n="cta_members">認識成員 →</a>
+        </div>
+        <div class="social">
+          <a href="https://www.youtube.com/channel/UC-LPzK1A-a9gQgeLnASNkFg" target="_blank" rel="noopener">YouTube ↗</a>
+          <a href="https://www.tunecore.co.jp/artists/KairisVeil" target="_blank" rel="noopener">TuneCore ↗</a>
+          <a href="https://music.apple.com/jp/artist/6823884744" target="_blank" rel="noopener">Apple Music ↗</a>
+          <a href="#links" data-i18n="soc_all">所有官方連結 →</a>
+        </div>
+      </div>
+      <ul class="triptych">
+        <li><a href="#annie"><img src="img/annie.jpg" width="900" height="1200" alt="Annie"><span class="cap">Annie</span></a></li>
+        <li><a href="#reina"><img src="img/reina.jpg" width="900" height="1200" alt="Reina"><span class="cap">Reina</span></a></li>
+        <li><a href="#liora"><img src="img/liora.jpg" width="900" height="1200" alt="Liora"><span class="cap">Liora</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <p class="label">About</p>
+        <h2 class="title" data-i18n="about_h">關於企劃</h2>
+        <p class="about-tag">Many voices. One creative world.</p>
+        <p class="body" data-i18n="about_bio">Kairis Veil 是 2026 年成立的多語音樂企劃，以電影般的敘事，不限定曲風，讓每首歌長成自己的樣子。透過英文、日文與華語歌曲，把人物、情感與影像連成同一個世界。</p>
+        <p class="ai" data-i18n="about_ai">作品採用 AI 輔助製作，由創作方向、選版與製作決策凝聚成完整企劃。</p>
+      </div>
+      <ul class="principles">
+        <li>
+          <h3>Human before spectacle</h3>
+          <p data-i18n="p1">技巧可以壯闊，情感必須真實。每首歌先找到一個無法被替代的人生瞬間。</p>
+        </li>
+        <li>
+          <h3>A film in every song</h3>
+          <p data-i18n="p2">場景、光線、聲音與沉默共同敘事；歌曲不是背景，而是一部看不見的電影。</p>
+        </li>
+        <li>
+          <h3>Identity without limits</h3>
+          <p data-i18n="p3">語言與角色維持清楚辨識，關係卻不被固定。每段人生都能選擇最合適的見證者。</p>
+        </li>
+        <li>
+          <h3>Leave a little light</h3>
+          <p data-i18n="p4">悲傷可以抵達最深處，但最後仍留一道縫，讓人知道自己能走回來。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="vocalists">
+    <div class="wrap voc-head">
+      <p class="label">Members</p>
+      <h2 class="title" data-i18n="voc_h">成員</h2>
+    </div>
+
+    <article class="voice v-annie" id="annie">
+      <div class="wrap voice-grid">
+        <figure class="voice-fig"><img src="img/annie-studio.jpg" width="900" height="1200" loading="lazy" alt="Annie, Kairis Veil vocalist"></figure>
+        <div class="voice-info">
+          <p class="mini role">The Flame · English Main Vocal / Piano</p>
+          <h3>Annie</h3>
+          <p class="quote" lang="en">“Even after loss, I still choose to love.”</p>
+          <dl class="facts">
+            <div><dt data-i18n="lbl_lang">語言</dt><dd data-i18n="lang_en">英文</dd></div>
+            <div><dt data-i18n="lbl_origin">出身</dt><dd data-i18n="origin_annie">國際 / 西方</dd></div>
+            <div><dt data-i18n="lbl_color">代表色</dt><dd><i class="sw black"></i><span data-i18n="col_black">黑</span></dd></div>
+            <div><dt data-i18n="lbl_theme">核心主題</dt><dd data-i18n="theme_annie">重生、信念、承諾</dd></div>
+          </dl>
+          <p class="desc" data-i18n="voice_annie">成熟而清澈的女中音，低處克制，直到高潮才讓裂痕與力量同時浮現。</p>
+          <p class="desc arc"><b class="mini" data-i18n="lbl_arc">成長</b><span data-i18n="arc_annie">不再把所有人的命運扛在自己肩上，學會讓自己也被接住。</span></p>
+          
+          <div class="rep">
+            <p class="mini" data-i18n="lbl_rep">代表作</p>
+            <ul><li><a href="https://linkco.re/nqDbfEEg" target="_blank" rel="noopener">Learned You Too Late ↗</a></li><li><a href="https://linkco.re/tBqeTq5g" target="_blank" rel="noopener">The Dress I Never Wore ↗</a></li><li><a href="https://linkco.re/nM1f4XdC" target="_blank" rel="noopener">I Let You Love Me Wrong ↗</a></li><li><a href="https://linkco.re/Spn0TGEC" target="_blank" rel="noopener">The Weight of Being Fine ↗</a></li><li><a href="https://linkco.re/EXe2qQ7r" target="_blank" rel="noopener">Back to the Burn ↗</a></li><li><a href="https://linkco.re/63mqTTmm" target="_blank" rel="noopener">BLACK ↗</a></li></ul>
+          </div>
+          <details class="more">
+            <summary data-i18n="more_open">展開詳細資料</summary>
+            <div class="more-body">
+              <p class="core" data-i18n="core_annie"></p>
+              <dl class="pair">
+                <div><dt data-i18n="lbl_out">外在</dt><dd data-i18n="out_annie"></dd></div>
+                <div><dt data-i18n="lbl_in">內在</dt><dd data-i18n="in_annie"></dd></div>
+              </dl>
+              <div class="blk"><p class="mini" data-i18n="lbl_img">意象</p><ul class="tags"><li>Fire</li><li>Moon</li><li>Ash</li><li>Black Feather</li><li>Old Letters</li></ul></div>
+              <div class="blk"><p class="mini" data-i18n="lbl_life">日常</p><ul class="tags" data-i18n-list="life_annie"></ul></div>
+              <dl class="facts">
+                <div><dt data-i18n="lbl_bd">生日</dt><dd data-i18n="bd_annie"></dd></div>
+                <div><dt data-i18n="lbl_zod">星座</dt><dd data-i18n="zod_annie"></dd></div>
+                <div><dt data-i18n="lbl_part">聲部</dt><dd>Mezzo-Soprano</dd></div>
+              </dl>
+            </div>
+          </details>
+        </div>
+      </div>
+    </article>
+
+    <article class="voice v-reina flip" id="reina">
+      <div class="wrap voice-grid">
+        <figure class="voice-fig"><img src="img/reina-studio.jpg" width="900" height="1200" loading="lazy" alt="Reina, Kairis Veil vocalist"></figure>
+        <div class="voice-info">
+          <p class="mini role">The Light · Japanese Main Vocal / Violin</p>
+          <h3>Reina <span class="cjk">澪奈</span></h3>
+          <p class="quote" lang="ja">「答えが見えなくても、私はここで待っている。」</p>
+          <dl class="facts">
+            <div><dt data-i18n="lbl_lang">語言</dt><dd data-i18n="lang_ja">日文</dd></div>
+            <div><dt data-i18n="lbl_origin">出身</dt><dd data-i18n="origin_reina">日本</dd></div>
+            <div><dt data-i18n="lbl_color">代表色</dt><dd><i class="sw white"></i><span data-i18n="col_white">白</span></dd></div>
+            <div><dt data-i18n="lbl_theme">核心主題</dt><dd data-i18n="theme_reina">等待、希望、青春</dd></div>
+          </dl>
+          <p class="desc" data-i18n="voice_reina">像在銀幕旁輕聲說故事；細膩、透明，內裡有不動聲色的堅定。</p>
+          <p class="desc arc"><b class="mini" data-i18n="lbl_arc">成長</b><span data-i18n="arc_reina">在總是替別人著想之後，開始把自己的願望也放進未來。</span></p>
+          
+          <div class="rep">
+            <p class="mini" data-i18n="lbl_rep">代表作</p>
+            <ul><li><a href="https://linkco.re/5AqnCv8z" target="_blank" rel="noopener">Before the Bell ↗</a></li><li><a href="https://linkco.re/VZbPnsFd" target="_blank" rel="noopener">三年日記 ↗</a></li><li><a href="https://linkco.re/a9TFAF0f" target="_blank" rel="noopener">ただいま ↗</a></li><li><a href="https://linkco.re/3SS473hM" target="_blank" rel="noopener">WHITE ↗</a></li></ul>
+          </div>
+          <details class="more">
+            <summary data-i18n="more_open">展開詳細資料</summary>
+            <div class="more-body">
+              <p class="core" data-i18n="core_reina"></p>
+              <dl class="pair">
+                <div><dt data-i18n="lbl_out">外在</dt><dd data-i18n="out_reina"></dd></div>
+                <div><dt data-i18n="lbl_in">內在</dt><dd data-i18n="in_reina"></dd></div>
+              </dl>
+              <div class="blk"><p class="mini" data-i18n="lbl_img">意象</p><ul class="tags"><li>Snow</li><li>Railway</li><li>Morning Light</li><li>Sea Breeze</li><li>White Flowers</li></ul></div>
+              <div class="blk"><p class="mini" data-i18n="lbl_life">日常</p><ul class="tags" data-i18n-list="life_reina"></ul></div>
+              <dl class="facts">
+                <div><dt data-i18n="lbl_bd">生日</dt><dd data-i18n="bd_reina"></dd></div>
+                <div><dt data-i18n="lbl_zod">星座</dt><dd data-i18n="zod_reina"></dd></div>
+                <div><dt data-i18n="lbl_part">聲部</dt><dd>Lyric Soprano</dd></div>
+              </dl>
+            </div>
+          </details>
+        </div>
+      </div>
+    </article>
+
+    <article class="voice v-liora" id="liora">
+      <div class="wrap voice-grid">
+        <figure class="voice-fig"><img src="img/liora-studio.jpg" width="900" height="1200" loading="lazy" alt="Liora, Kairis Veil vocalist"></figure>
+        <div class="voice-info">
+          <p class="mini role">The Heart · Mandarin Main Vocal / Bass</p>
+          <h3>Liora <span class="cjk">黎若</span></h3>
+          <p class="quote" lang="zh-Hant">「有些人離開了，愛沒有。」</p>
+          <dl class="facts">
+            <div><dt data-i18n="lbl_lang">語言</dt><dd data-i18n="lang_zh">華語</dd></div>
+            <div><dt data-i18n="lbl_origin">出身</dt><dd data-i18n="origin_liora">台灣</dd></div>
+            <div><dt data-i18n="lbl_color">代表色</dt><dd><i class="sw red"></i><span data-i18n="col_red">深紅</span></dd></div>
+            <div><dt data-i18n="lbl_theme">核心主題</dt><dd data-i18n="theme_liora">思念、成熟、遺憾</dd></div>
+          </dl>
+          <p class="desc" data-i18n="voice_liora">冷靜而有重量的都會女聲；越靠近真心，越少字，越不留退路。</p>
+          <p class="desc arc"><b class="mini" data-i18n="lbl_arc">成長</b><span data-i18n="arc_liora">不再讓沉默替自己做決定，學會在失去以前說出重要的話。</span></p>
+          
+          <div class="rep">
+            <p class="mini" data-i18n="lbl_rep">代表作</p>
+            <ul><li><a href="https://linkco.re/99M6ZmZs" target="_blank" rel="noopener">點絳唇 ↗</a></li><li><a href="https://linkco.re/8cHufUPZ" target="_blank" rel="noopener">見字如面 ↗</a></li><li><a href="https://linkco.re/GpQEvaPx" target="_blank" rel="noopener">RED ↗</a></li></ul>
+          </div>
+          <details class="more">
+            <summary data-i18n="more_open">展開詳細資料</summary>
+            <div class="more-body">
+              <p class="core" data-i18n="core_liora"></p>
+              <dl class="pair">
+                <div><dt data-i18n="lbl_out">外在</dt><dd data-i18n="out_liora"></dd></div>
+                <div><dt data-i18n="lbl_in">內在</dt><dd data-i18n="in_liora"></dd></div>
+              </dl>
+              <div class="blk"><p class="mini" data-i18n="lbl_img">意象</p><ul class="tags"><li>Rain</li><li>City</li><li>Rose</li><li>Mirror</li><li>Neon</li><li>Red Wine</li></ul></div>
+              <div class="blk"><p class="mini" data-i18n="lbl_life">日常</p><ul class="tags" data-i18n-list="life_liora"></ul></div>
+              <dl class="facts">
+                <div><dt data-i18n="lbl_bd">生日</dt><dd data-i18n="bd_liora"></dd></div>
+                <div><dt data-i18n="lbl_zod">星座</dt><dd data-i18n="zod_liora"></dd></div>
+                <div><dt data-i18n="lbl_part">聲部</dt><dd>Mezzo-Soprano</dd></div>
+              </dl>
+            </div>
+          </details>
+        </div>
+      </div>
+    </article>
+
+    <article class="voice v-kael flip" id="kael">
+      <div class="wrap voice-grid">
+        <figure class="voice-fig"><img src="img/kael.jpg" width="900" height="1200" loading="lazy" alt="Kael, Kairis Veil vocalist"></figure>
+        <div class="voice-info">
+          <p class="mini role">The Wanderer · English Male Vocal / Drums</p>
+          <h3>Kael</h3>
+          <p class="quote" lang="en">“Not a prince. Not a hero. A man who has truly lived.”</p>
+          <dl class="facts">
+            <div><dt data-i18n="lbl_lang">語言</dt><dd data-i18n="lang_en">英文</dd></div>
+            <div><dt data-i18n="lbl_origin">出身</dt><dd data-i18n="origin_kael"></dd></div>
+            <div><dt data-i18n="lbl_color">代表色</dt><dd><i class="sw grey"></i><span data-i18n="col_grey">冷灰</span></dd></div>
+            <div><dt data-i18n="lbl_theme">核心主題</dt><dd data-i18n="theme_kael"></dd></div>
+          </dl>
+          <p class="desc" data-i18n="voice_kael"></p>
+          <details class="more">
+            <summary data-i18n="more_open">展開詳細資料</summary>
+            <div class="more-body">
+              <p class="core" data-i18n="core_kael"></p>
+              <dl class="pair">
+                <div><dt data-i18n="lbl_out">外在</dt><dd data-i18n="out_kael"></dd></div>
+                <div><dt data-i18n="lbl_in">內在</dt><dd data-i18n="in_kael"></dd></div>
+              </dl>
+              <div class="blk"><p class="mini" data-i18n="lbl_img">意象</p><ul class="tags"><li>Wood</li><li>Wind &amp; Snow</li><li>Road</li><li>Work Marks</li></ul></div>
+              <div class="blk"><p class="mini" data-i18n="lbl_roles">角色</p><ul class="tags" data-i18n-list="kael_roles"></ul></div>
+              <dl class="facts">
+                <div><dt data-i18n="lbl_bd">生日</dt><dd data-i18n="bd_kael"></dd></div>
+                <div><dt data-i18n="lbl_zod">星座</dt><dd data-i18n="zod_kael"></dd></div>
+              </dl>
+            </div>
+          </details>
+        </div>
+      </div>
+    </article>
+
+    <article class="voice v-yoshiki" id="yoshiki">
+      <div class="wrap voice-grid">
+        <figure class="voice-fig"><img src="img/yoshiki.jpg" width="900" height="1200" loading="lazy" alt="Yoshiki, Kairis Veil vocalist"></figure>
+        <div class="voice-info">
+          <p class="mini role">The Bridge · Founder / Producer / Storyteller · Vocal / Guitar</p>
+          <h3>Yoshiki</h3>
+          <p class="quote" lang="en">“Every person carries a story worth remembering.”</p>
+          <dl class="facts">
+            <div><dt data-i18n="lbl_lang">語言</dt><dd data-i18n="lang_yoshi">日文 / 華語</dd></div>
+            <div><dt data-i18n="lbl_origin">出身</dt><dd data-i18n="origin_yoshiki"></dd></div>
+            <div><dt data-i18n="lbl_color">代表色</dt><dd><i class="sw navy"></i><span data-i18n="col_navy">深藍</span></dd></div>
+            <div><dt data-i18n="lbl_theme">核心主題</dt><dd data-i18n="theme_yoshiki"></dd></div>
+          </dl>
+          <p class="desc" data-i18n="voice_yoshiki"></p>
+          <details class="more">
+            <summary data-i18n="more_open">展開詳細資料</summary>
+            <div class="more-body">
+              <p class="core" data-i18n="core_yoshiki"></p>
+              <dl class="pair">
+                <div><dt data-i18n="lbl_out">外在</dt><dd data-i18n="out_yoshiki"></dd></div>
+                <div><dt data-i18n="lbl_in">內在</dt><dd data-i18n="in_yoshiki"></dd></div>
+              </dl>
+              <div class="blk"><p class="mini" data-i18n="lbl_img">意象</p><ul class="tags"><li>Bridge</li><li>Studio</li><li>Camera</li><li>Two Cities</li></ul></div>
+              <div class="blk"><p class="mini" data-i18n="lbl_roles">角色</p><ul class="tags" data-i18n-list="yoshi_roles"></ul></div>
+              <dl class="facts">
+                <div><dt data-i18n="lbl_bd">生日</dt><dd data-i18n="bd_yoshiki"></dd></div>
+                <div><dt data-i18n="lbl_zod">星座</dt><dd data-i18n="zod_yoshiki"></dd></div>
+              </dl>
+            </div>
+          </details>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="leads" id="story-leads">
+    <div class="wrap">
+      <p class="label">Story pairing</p>
+      <p class="note" data-i18n="leads_note"></p>
+    </div>
+  </section>
+
+  <section class="works" id="works">
+    <div class="wrap">
+      <p class="label">Official releases · Kairis Veil Records</p>
+      <h2 class="title" data-i18n="works_h">沒有同一種前奏，也沒有被複製的人生。</h2>
+      <p class="sub-line" data-i18n="works_sub">每首歌都有自己的場景、情感弧線與聲音辨識。曲風可以改變，角色的靈魂不會。</p>
+      <div class="latest">
+        <a class="latest-cv" href="https://linkco.re/5AqnCv8z" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-bb.jpg" width="480" height="480" alt=""></a>
+        <div class="latest-copy">
+          <p class="mini" data-i18n="latest_lbl">最新發行 · 2026.12.03</p>
+          <h3 class="latest-title">Before the Bell</h3>
+          <p class="rel-meta"><span class="who"><i class="dot dot-reina"></i>Reina</span><span class="sep">·</span><span data-i18n="lang_ja">日文</span><span class="sep">·</span><span data-i18n="type_xmas">聖誕情歌</span></p>
+          <p class="latest-desc" data-i18n="latest_desc">雪夜裡，兩個人等著午夜的鐘聲，仍然隔著半步的距離。</p>
+          <div class="rel-actions"><a class="pill tc big" href="https://linkco.re/5AqnCv8z" target="_blank" rel="noopener" aria-label="TuneCore: Before the Bell" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt big" href="https://www.tunecore.co.jp/to/youtube_music_key/2085954" target="_blank" rel="noopener" aria-label="YouTube Music: Before the Bell" data-i18n="btn_ym">YouTube Music</a></div>
+        </div>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter">
+        <button type="button" data-filter="all" aria-pressed="true" data-i18n="f_all">全部</button>
+        <button type="button" data-filter="annie" aria-pressed="false">Annie</button>
+        <button type="button" data-filter="reina" aria-pressed="false">Reina</button>
+        <button type="button" data-filter="liora" aria-pressed="false">Liora</button>
+      </div>
+      <ul class="rel-grid">
+        <!--
+          新作範本：複製下面整段 <li> 貼到這一行下面（最新的放最上面），把【】裡的內容換掉；
+          封面圖放進 img/ 資料夾（建議 480x480 的 jpg）。
+          data-singer 填 annie / reina / liora；lang_xx 填 lang_ja / lang_zh / lang_en。
+        <li class="rel" data-singer="【reina】">
+          <a class="cv" href="【TuneCore 連結】" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/【封面檔名】.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="ja">【歌名】</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-reina"></i>Reina</span><span class="sep">·</span><span data-i18n="lang_ja">語言</span><span class="sep">·</span><time>【2026.12.18】</time></p>
+            <div class="rel-actions"><a class="pill tc" href="【TuneCore 連結】" target="_blank" rel="noopener" aria-label="TuneCore: 【歌名】" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="【YouTube 連結】" target="_blank" rel="noopener" aria-label="YouTube MV: 【歌名】" data-i18n="btn_mv">YouTube MV</a></div>
+          </div>
+        </li>
+        -->
+        <li class="rel" data-singer="liora">
+          <a class="cv" href="https://linkco.re/99M6ZmZs" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-djc.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="zh-Hant">點絳唇</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-liora"></i>Liora</span><span class="sep">·</span><span data-i18n="lang_zh">語言</span><span class="sep">·</span><time>2026.11.30</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/99M6ZmZs" target="_blank" rel="noopener" aria-label="TuneCore: 點絳唇" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.tunecore.co.jp/to/youtube_music_key/2083943" target="_blank" rel="noopener" aria-label="YouTube Music: 點絳唇" data-i18n="btn_ym">YouTube Music</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="liora">
+          <a class="cv" href="https://linkco.re/8cHufUPZ" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-jzrm.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="zh-Hant">見字如面</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-liora"></i>Liora</span><span class="sep">·</span><span data-i18n="lang_zh">語言</span><span class="sep">·</span><time>2026.11.23</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/8cHufUPZ" target="_blank" rel="noopener" aria-label="TuneCore: 見字如面" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.youtube.com/watch?v=jPdOq_hDsTY" target="_blank" rel="noopener" aria-label="YouTube MV: 見字如面" data-i18n="btn_mv">YouTube MV</a><a class="sub" href="https://www.youtube.com/watch?v=DRlDSgnDre4" target="_blank" rel="noopener" aria-label="Lyric Video: 見字如面" data-i18n="btn_lv">歌詞影片</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="liora">
+          <a class="cv" href="https://linkco.re/GpQEvaPx" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-red.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="zh-Hant">RED</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-liora"></i>Liora</span><span class="sep">·</span><span data-i18n="lang_zh">語言</span><span class="sep">·</span><time>2026.11.20</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/GpQEvaPx" target="_blank" rel="noopener" aria-label="TuneCore: RED" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.youtube.com/watch?v=kVosWDbcCCA" target="_blank" rel="noopener" aria-label="YouTube MV: RED" data-i18n="btn_mv">YouTube MV</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="reina">
+          <a class="cv" href="https://linkco.re/VZbPnsFd" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-snn.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="ja">三年日記</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-reina"></i>Reina</span><span class="sep">·</span><span data-i18n="lang_ja">語言</span><span class="sep">·</span><time>2026.11.20</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/VZbPnsFd" target="_blank" rel="noopener" aria-label="TuneCore: 三年日記" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.youtube.com/watch?v=b7Vx4EuHIm0" target="_blank" rel="noopener" aria-label="YouTube Lyric Video: 三年日記" data-i18n="btn_ylv">YouTube 歌詞影片</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="reina">
+          <a class="cv" href="https://linkco.re/a9TFAF0f" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-tad.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="ja">ただいま</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-reina"></i>Reina</span><span class="sep">·</span><span data-i18n="lang_ja">語言</span><span class="sep">·</span><time>2026.11.20</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/a9TFAF0f" target="_blank" rel="noopener" aria-label="TuneCore: ただいま" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.youtube.com/watch?v=rjRjQ77bKiM" target="_blank" rel="noopener" aria-label="YouTube MV: ただいま" data-i18n="btn_mv">YouTube MV</a><a class="sub" href="https://www.youtube.com/watch?v=JyR45OhqJEY" target="_blank" rel="noopener" aria-label="Lyric Video: ただいま" data-i18n="btn_lv">歌詞影片</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="annie">
+          <a class="cv" href="https://linkco.re/nqDbfEEg" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-lytl.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="en">Learned You Too Late</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-annie"></i>Annie</span><span class="sep">·</span><span data-i18n="lang_en">語言</span><span class="sep">·</span><time>2026.11.14</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/nqDbfEEg" target="_blank" rel="noopener" aria-label="TuneCore: Learned You Too Late" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.tunecore.co.jp/to/youtube_music_key/2031640" target="_blank" rel="noopener" aria-label="YouTube Music: Learned You Too Late" data-i18n="btn_ym">YouTube Music</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="reina">
+          <a class="cv" href="https://linkco.re/3SS473hM" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-white.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="ja">WHITE</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-reina"></i>Reina</span><span class="sep">·</span><span data-i18n="lang_ja">語言</span><span class="sep">·</span><time>2026.11.13</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/3SS473hM" target="_blank" rel="noopener" aria-label="TuneCore: WHITE" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.youtube.com/watch?v=41q75V08Gio" target="_blank" rel="noopener" aria-label="YouTube MV: WHITE" data-i18n="btn_mv">YouTube MV</a><a class="sub" href="https://www.youtube.com/watch?v=zM-kFFYY9cs" target="_blank" rel="noopener" aria-label="Lyric Video: WHITE" data-i18n="btn_lv">歌詞影片</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="annie">
+          <a class="cv" href="https://linkco.re/tBqeTq5g" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-dress.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="en">The Dress I Never Wore</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-annie"></i>Annie</span><span class="sep">·</span><span data-i18n="lang_en">語言</span><span class="sep">·</span><time>2026.10.22</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/tBqeTq5g" target="_blank" rel="noopener" aria-label="TuneCore: The Dress I Never Wore" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.youtube.com/watch?v=ZLgXFFKh9v4" target="_blank" rel="noopener" aria-label="YouTube MV: The Dress I Never Wore" data-i18n="btn_mv">YouTube MV</a><a class="sub" href="https://www.youtube.com/watch?v=8sJ4_Ns3t0k" target="_blank" rel="noopener" aria-label="Lyric Video: The Dress I Never Wore" data-i18n="btn_lv">歌詞影片</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="annie">
+          <a class="cv" href="https://linkco.re/nM1f4XdC" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-ilylmw.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="en">I Let You Love Me Wrong</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-annie"></i>Annie</span><span class="sep">·</span><span data-i18n="lang_en">語言</span><span class="sep">·</span><time>2026.10.21</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/nM1f4XdC" target="_blank" rel="noopener" aria-label="TuneCore: I Let You Love Me Wrong" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.youtube.com/watch?v=r-wiF_AJXPM" target="_blank" rel="noopener" aria-label="YouTube Lyric Video: I Let You Love Me Wrong" data-i18n="btn_ylv">YouTube 歌詞影片</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="annie">
+          <a class="cv" href="https://linkco.re/Spn0TGEC" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-twobf.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="en">The Weight of Being Fine</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-annie"></i>Annie</span><span class="sep">·</span><span data-i18n="lang_en">語言</span><span class="sep">·</span><time>2026.10.21</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/Spn0TGEC" target="_blank" rel="noopener" aria-label="TuneCore: The Weight of Being Fine" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.youtube.com/watch?v=sdryOLY2sjg" target="_blank" rel="noopener" aria-label="YouTube Lyric Video: The Weight of Being Fine" data-i18n="btn_ylv">YouTube 歌詞影片</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="annie">
+          <a class="cv" href="https://linkco.re/EXe2qQ7r" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-bttb.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="en">Back to the Burn</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-annie"></i>Annie</span><span class="sep">·</span><span data-i18n="lang_en">語言</span><span class="sep">·</span><time>2026.10.18</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/EXe2qQ7r" target="_blank" rel="noopener" aria-label="TuneCore: Back to the Burn" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.youtube.com/watch?v=hvHquCftXNA" target="_blank" rel="noopener" aria-label="YouTube Lyric Video: Back to the Burn" data-i18n="btn_ylv">YouTube 歌詞影片</a></div>
+          </div>
+        </li>
+        <li class="rel" data-singer="annie">
+          <a class="cv" href="https://linkco.re/63mqTTmm" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-black.jpg" width="480" height="480" loading="lazy" alt=""></a>
+          <div class="rel-body">
+            <h3 class="rel-title" lang="en">BLACK</h3>
+            <p class="rel-meta"><span class="who"><i class="dot dot-annie"></i>Annie</span><span class="sep">·</span><span data-i18n="lang_en">語言</span><span class="sep">·</span><time>2026.10.18</time></p>
+            <div class="rel-actions"><a class="pill tc" href="https://linkco.re/63mqTTmm" target="_blank" rel="noopener" aria-label="TuneCore: BLACK" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="https://www.youtube.com/watch?v=qqAmCVOXf7I" target="_blank" rel="noopener" aria-label="YouTube MV: BLACK" data-i18n="btn_mv">YouTube MV</a><a class="sub" href="https://www.youtube.com/watch?v=8jh4pK25phg" target="_blank" rel="noopener" aria-label="Lyric Video: BLACK" data-i18n="btn_lv">歌詞影片</a></div>
+          </div>
+        </li>
+      </ul>
+      <p class="foot-note" data-i18n="works_now">三位主唱皆已發行作品，新作發行後會加入此列表。</p>
+      <p class="foot-note" data-i18n="works_note">各平台是否上架，依地區與上架狀態而異。</p>
+    </div>
+  </section>
+
+  <section class="links" id="links">
+    <div class="wrap">
+      <p class="label">Official links</p>
+      <h2 class="title" data-i18n="links_h">官方連結</h2>
+      <p class="sub-line" data-i18n="links_sub">以下是 Kairis Veil 的官方頻道與社群。</p>
+
+      <div class="link-group">
+        <span class="mini" data-i18n="grp_channels">頻道與藝人頁</span>
+        <a class="linkrow" href="https://www.youtube.com/channel/UC-LPzK1A-a9gQgeLnASNkFg" target="_blank" rel="noopener">
+          <span class="ln">YouTube</span><span class="ld" data-i18n="yt_d">官方頻道（@KairisVeil）</span><span class="arr">↗</span>
+        </a>
+        <a class="linkrow" href="https://www.tunecore.co.jp/artists/KairisVeil" target="_blank" rel="noopener">
+          <span class="ln">TuneCore Japan</span><span class="ld" data-i18n="tc_d">官方藝人頁與作品列表</span><span class="arr">↗</span>
+        </a>
+        <a class="linkrow" href="https://music.apple.com/jp/artist/6823884744" target="_blank" rel="noopener">
+          <span class="ln">Apple Music</span><span class="ld" data-i18n="am_d">官方藝人頁</span><span class="arr">↗</span>
+        </a>
+        <a class="linkrow" href="https://open.spotify.com/artist/7dglXRCMCTws8lzkn2nUQ4" target="_blank" rel="noopener">
+          <span class="ln">Spotify</span><span class="ld" data-i18n="am_d">官方藝人頁</span><span class="arr">↗</span>
+        </a>
+        <a class="linkrow" href="https://www.instagram.com/kairisveil/" target="_blank" rel="noopener">
+          <span class="ln">Instagram</span><span class="ld">@kairisveil</span><span class="arr">↗</span>
+        </a>
+        <a class="linkrow" href="https://x.com/kairisveil" target="_blank" rel="noopener">
+          <span class="ln">X</span><span class="ld">@kairisveil</span><span class="arr">↗</span>
+        </a>
+        <a class="linkrow" href="https://www.tiktok.com/@kairis.veil" target="_blank" rel="noopener">
+          <span class="ln">TikTok</span><span class="ld">@kairis.veil</span><span class="arr">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="label">Contact</p>
+        <h2 class="title" data-i18n="contact_h">帶一個故事來，我們一起為它找到聲音。</h2>
+        <p class="lead2" data-i18n="contact_scope">受理音樂合作、媒體、授權與官方身分查核。</p>
+        <p class="how" data-i18n="contact_how">來信請註明姓名／單位、事由、相關作品，以及回覆方式。</p>
+        <div class="mailbox">
+          <span class="mini" data-i18n="mail_label">商務信箱</span>
+          <p class="addr" id="m-addr">kairisveil@gmail.com</p>
+          <div class="row">
+            <button class="btn small" type="button" id="m-copy" data-i18n="copy_addr">複製信箱</button>
+            <span class="status" id="m-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+        <p class="credits" data-i18n="credits">藝人：Kairis Veil ・ 廠牌：Kairis Veil Records</p>
+      </div>
+
+      <div class="composer">
+        <h3 data-i18n="composer_h">先整理好訊息</h3>
+        <p class="cnote" data-i18n="composer_note">這裡只整理文字，不會送出。</p>
+        <form id="c-form" novalidate>
+          <div class="field">
+            <label for="c-topic" data-i18n="c_topic">事由</label>
+            <select id="c-topic">
+              <option value="collab" data-i18n="opt_collab">合作邀請</option>
+              <option value="press" data-i18n="opt_press">媒體與採訪</option>
+              <option value="license" data-i18n="opt_license">授權</option>
+              <option value="verify" data-i18n="opt_verify">官方身分查核</option>
+              <option value="other" data-i18n="opt_other">其他</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-name" data-i18n="c_name">姓名／單位</label>
+            <input id="c-name" type="text" autocomplete="name" data-i18n-ph="c_ph_name" placeholder="姓名或單位名稱">
+          </div>
+          <div class="field">
+            <label for="c-related" data-i18n="c_related">相關作品</label>
+            <input id="c-related" type="text" data-i18n-ph="c_ph_related" placeholder="例如 Back to the Burn">
+          </div>
+          <div class="field">
+            <label for="c-reply" data-i18n="c_reply">回覆方式</label>
+            <input id="c-reply" type="text" data-i18n-ph="c_ph_reply" placeholder="例如 Email 或社群帳號">
+          </div>
+          <div class="field">
+            <label for="c-msg" data-i18n="c_msg">訊息內容</label>
+            <textarea id="c-msg" rows="4" data-i18n-ph="c_ph_msg" placeholder="想詢問或提案的內容"></textarea>
+          </div>
+          <div class="field out">
+            <label for="c-out" data-i18n="c_out">整理後的文字</label>
+            <textarea id="c-out" rows="7" readonly></textarea>
+          </div>
+          <div class="actions">
+            <button class="btn primary" type="submit" id="c-copy" data-i18n="c_copy">複製內容</button>
+            <a class="btn" id="c-mail" href="mailto:kairisveil@gmail.com" data-i18n="c_mail">用郵件程式開啟</a>
+            <span class="status" id="c-status" role="status" aria-live="polite"></span>
+          </div>
+          <p class="hint" data-i18n="c_hint">若郵件程式沒有反應，請複製文字與信箱後自行寄出。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand">Kairis Veil</span>
+    <span>Every voice carries a story.</span>
+    <span>© 2026 Kairis Veil · Kairis Veil Records · Official Website</span>
+    <span data-i18n="ai_note">音樂、歌詞與視覺以 AI 輔助製作。</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var D = {
+    zh: {
+      nav_about: "企劃", nav_voc: "成員", nav_works: "作品", nav_links: "官方連結", nav_contact: "聯絡",
+      hero_lead: "Kairis Veil 以三種語言、多位歌者，唱沉靜的抒情，也唱舞曲，不被單一曲風限定。每首歌都有自己的場景與人生，在聲音與影像之間留下重量。",
+      cta_works: "進入作品世界", cta_members: "認識成員 →", soc_all: "所有官方連結 →",
+      about_h: "關於企劃",
+      about_bio: "Kairis Veil 是 2026 年成立的多語音樂企劃，以電影般的敘事，不限定曲風，讓每首歌長成自己的樣子。透過英文、日文與華語歌曲，把人物、情感與影像連成同一個世界。",
+      about_ai: "作品採用 AI 輔助製作，由創作方向、選版與製作決策凝聚成完整企劃。",
+      p1: "技巧可以壯闊，情感必須真實。每首歌先找到一個無法被替代的人生瞬間。",
+      p2: "場景、光線、聲音與沉默共同敘事；歌曲不是背景，而是一部看不見的電影。",
+      p3: "語言與角色維持清楚辨識，關係卻不被固定。每段人生都能選擇最合適的見證者。",
+      p4: "悲傷可以抵達最深處，但最後仍留一道縫，讓人知道自己能走回來。",
+      voc_h: "成員",
+      more_open: "展開詳細資料",
+      lbl_out: "外在",
+      lbl_in: "內在",
+      lbl_img: "意象",
+      lbl_life: "日常",
+      lbl_bd: "生日",
+      lbl_zod: "星座",
+      lbl_part: "聲部",
+      bd_annie: "4 月 30 日",
+      zod_annie: "金牛座",
+      bd_reina: "3 月 16 日",
+      zod_reina: "雙魚座",
+      bd_liora: "9 月 28 日",
+      zod_liora: "天秤座",
+      core_annie: "她像一場燒過之後仍然站著的火。面對一次次失去，她仍選擇相信愛與承諾。",
+      out_annie: "成熟、冷靜、安靜。說話慢，先觀察，不搶焦點。",
+      in_annie: "極度忠誠，善於照顧別人。自己受傷時，幾乎不說。",
+      core_reina: "她像黎明，不因耀眼，而因安靜。即使沒有人注意，也一直照亮別人。",
+      out_reina: "溫柔、親切、有禮貌，總帶著淡淡的微笑。",
+      in_reina: "比任何人都固執。一旦決定等待或守護，幾乎不會改變。",
+      core_liora: "她像城市的夜晚：成熟、神秘、有氣場，帶著距離感，內裡卻比任何人都重感情。",
+      out_liora: "自信、直接，知道自己要什麼，不喜歡浪費時間。",
+      in_liora: "嘴硬，容易逞強。越重要的人，越難說出口。",
+      life_annie: ["夜間創作", "咖啡", "雨", "未寄出的信", "舊照片"],
+      life_reina: ["清晨散步", "熱茶", "日記", "明信片", "車站"],
+      life_liora: ["夜間開車", "紅茶", "黑膠", "老電影", "雨"],
+      lbl_lang: "語言", lbl_origin: "出身", lbl_color: "代表色", lbl_theme: "核心主題", lbl_arc: "成長", lbl_rep: "代表作",
+      lang_ja: "日文", lang_zh: "華語", lang_en: "英文",
+      origin_annie: "國際 / 西方", origin_reina: "日本", origin_liora: "台灣",
+      col_white: "白", col_red: "深紅", col_black: "黑",
+      theme_annie: "重生、信念、承諾", theme_reina: "等待、希望、青春", theme_liora: "思念、成熟、遺憾",
+      voice_annie: "成熟而清澈的女中音，低處克制，直到高潮才讓裂痕與力量同時浮現。",
+      voice_reina: "像在銀幕旁輕聲說故事；細膩、透明，內裡有不動聲色的堅定。",
+      voice_liora: "冷靜而有重量的都會女聲；越靠近真心，越少字，越不留退路。",
+      arc_annie: "不再把所有人的命運扛在自己肩上，學會讓自己也被接住。",
+      arc_reina: "在總是替別人著想之後，開始把自己的願望也放進未來。",
+      arc_liora: "不再讓沉默替自己做決定，學會在失去以前說出重要的話。",
+      lbl_roles: "角色", col_grey: "冷灰", col_navy: "深藍", lang_yoshi: "日文 / 華語",
+      bd_kael: "1 月 20 日", zod_kael: "水瓶座", bd_yoshiki: "7 月 15 日", zod_yoshiki: "巨蟹座",
+      origin_kael: "北歐 / 西方", origin_yoshiki: "日本（台灣與日本家庭）",
+      theme_kael: "責任、沉默、承擔", theme_yoshiki: "連結、記憶、故事",
+      voice_kael: "成熟、可靠、寡言。不靠言語，靠行動說話。",
+      voice_yoshiki: "溫和、耐心、容易親近，外冷內暖。",
+      core_kael: "不是王子，也不是英雄，是一個真正活過的男人。",
+      out_kael: "粗獷、沉默，像被風雪與木頭磨過的人。",
+      in_kael: "肩上扛著父親、丈夫、戰友與陌生人的重量；責任感很重，卻很少說出口。",
+      core_yoshiki: "他是一座橋，連著日本與台灣，也連著每一段值得被記住的人生。",
+      out_yoshiki: "安靜、克制，第一眼帶著一點距離。",
+      in_yoshiki: "溫暖而有耐心，總把別人的故事放在自己前面。",
+      leads_h: "他們反覆出現，卻不重複同一種人生。",
+      kael_id: "西方男性・約四十歲",
+      kael_world: "英文歌曲中反覆出現的男性角色。粗獷、沉默、可靠，像真正走過風暴的人。",
+      kael_rule: "他不是固定戀人，也不是英雄。他依每首歌的人生，成為最適合承受那段故事的人。",
+      kael_roles: ["父親", "丈夫", "戰友", "旅人", "木匠", "陌生人"],
+      yoshi_world: "出生於日本；父親是台灣人、母親是日本人。日文是母語，中文流利，連結日本與台灣的故事。",
+      yoshi_roles: ["戀人", "哥哥", "父親", "老師", "攝影師", "旅人"],
+      leads_note: "Annie 多與 Kael 出現在英文歌的故事裡；Reina 與 Liora 多與 Yoshiki 出現在日文與中文的故事裡。這是文化與敘事上的默契，不是固定配對。",
+      works_h: "沒有同一種前奏，也沒有被複製的人生。",
+      works_sub: "每首歌都有自己的場景、情感弧線與聲音辨識。曲風可以改變，角色的靈魂不會。",
+      type_single: "單曲 · 2026",
+      listen: "選擇串流平台 ↗",
+      latest_lbl: "最新發行 · 2026.12.03", type_xmas: "聖誕情歌", latest_desc: "雪夜裡，兩個人等著午夜的鐘聲，仍然隔著半步的距離。",
+      btn_tc: "TuneCore 串流", btn_mv: "YouTube MV", btn_ylv: "YouTube 歌詞影片", btn_ym: "YouTube Music", btn_lv: "歌詞影片", f_all: "全部",
+      ai_note: "音樂、歌詞與視覺以 AI 輔助製作。",
+      works_note: "各平台是否上架，依地區與上架狀態而異。",
+      works_now: "三位主唱皆已發行作品，新作發行後會加入此列表。",
+      links_h: "官方連結", links_sub: "以下是 Kairis Veil 的官方頻道與社群。",
+      grp_channels: "頻道與藝人頁", grp_releases: "作品連結",
+      yt_d: "官方頻道（@KairisVeil）", tc_d: "官方藝人頁與作品列表", am_d: "官方藝人頁", rel_d: "選擇串流平台收聽",
+      contact_h: "帶一個故事來，我們一起為它找到聲音。",
+      contact_scope: "受理音樂合作、媒體、授權與官方身分查核。",
+      contact_how: "來信請註明姓名／單位、事由、相關作品，以及回覆方式。",
+      mail_label: "商務信箱", copy_addr: "複製信箱",
+      credits: "藝人：Kairis Veil ・ 廠牌：Kairis Veil Records",
+      composer_h: "先整理好訊息", composer_note: "這裡只整理文字，不會送出。",
+      c_topic: "事由", opt_collab: "合作邀請", opt_press: "媒體與採訪", opt_license: "授權", opt_verify: "官方身分查核", opt_other: "其他",
+      c_name: "姓名／單位", c_ph_name: "姓名或單位名稱",
+      c_related: "相關作品", c_ph_related: "例如 Back to the Burn",
+      c_reply: "回覆方式", c_ph_reply: "例如 Email 或社群帳號",
+      c_msg: "訊息內容", c_ph_msg: "想詢問或提案的內容",
+      c_out: "整理後的文字", c_copy: "複製內容", c_copied: "已複製", c_manual: "請選取文字後手動複製。",
+      c_mail: "用郵件程式開啟", c_hint: "若郵件程式沒有反應，請複製文字與信箱後自行寄出。"
+    },
+    ja: {
+      nav_about: "コンセプト", nav_voc: "メンバー", nav_works: "作品", nav_links: "公式リンク", nav_contact: "お問い合わせ",
+      hero_lead: "Kairis Veil は、三つの言語、複数の歌い手で歌う音楽プロジェクト。静かなバラードも、ダンスも、ジャンルにとらわれず歌う。どの曲にもそれぞれの情景と人生があり、音と映像のあいだに、確かな重みを残していく。",
+      cta_works: "作品の世界へ", cta_members: "メンバーを見る →", soc_all: "公式リンク一覧 →",
+      about_h: "プロジェクトについて",
+      about_bio: "Kairis Veil は2026年に始まった多言語の音楽プロジェクト。映画のような物語性で、ジャンルを固定せず、一曲ごとに違う表情を見せます。英語・日本語・中国語の楽曲が、人物と感情と映像をひとつの世界につなぎます。",
+      about_ai: "作品は AI の支援で制作しています。創作の方向性、バージョンの選定、制作上の判断が、ひとつの企画としてまとまります。",
+      p1: "技巧は壮大でいい。けれど感情は本物でなければならない。どの曲も、替えのきかない人生の一瞬を見つけるところから始まる。",
+      p2: "情景、光、音、そして沈黙がともに物語る。歌は背景ではなく、目に見えない映画だ。",
+      p3: "言語とキャラクターははっきり識別できるまま、関係は固定しない。どの人生も、もっともふさわしい証人を選べる。",
+      p4: "悲しみは最も深いところへ届いてもいい。けれど最後に一筋の隙間を残し、戻ってこられると知らせる。",
+      voc_h: "メンバー",
+      more_open: "詳細プロフィール",
+      lbl_out: "表の顔",
+      lbl_in: "内面",
+      lbl_img: "イメージ",
+      lbl_life: "日常",
+      lbl_bd: "誕生日",
+      lbl_zod: "星座",
+      lbl_part: "声域",
+      bd_annie: "4月30日",
+      zod_annie: "牡牛座",
+      bd_reina: "3月16日",
+      zod_reina: "魚座",
+      bd_liora: "9月28日",
+      zod_liora: "天秤座",
+      core_annie: "燃え尽きたあとも、なお立ち続ける炎のような人。失うことを重ねても、彼女は愛と約束を信じることを選ぶ。",
+      out_annie: "成熟していて、冷静で、静か。ゆっくり話し、まず観察し、注目を奪わない。",
+      in_annie: "極めて忠実で、人を気づかうのが得意。自分が傷ついたときは、ほとんど何も言わない。",
+      core_reina: "夜明けのような人。眩しいからではなく、静かだから。誰にも気づかれなくても、ずっと誰かを照らしている。",
+      out_reina: "やさしく、親しみやすく、礼儀正しい。いつもかすかに微笑んでいる。",
+      in_reina: "誰よりも頑固。待つと決めたら、守ると決めたら、ほとんど変わらない。",
+      core_liora: "都会の夜のような人。大人びて、ミステリアスで、存在感があり、距離を感じさせる。けれど内側は誰よりも情が深い。",
+      out_liora: "自信があり、率直で、望むものを知っている。時間を無駄にするのを好まない。",
+      in_liora: "意地っ張りで、つい強がってしまう。大切な人ほど、本音を言えない。",
+      life_annie: ["夜の作曲", "コーヒー", "雨", "出せなかった手紙", "古い写真"],
+      life_reina: ["早朝の散歩", "温かいお茶", "日記", "絵葉書", "駅"],
+      life_liora: ["夜のドライブ", "紅茶", "レコード", "古い映画", "雨"],
+      lbl_lang: "言語", lbl_origin: "出身", lbl_color: "イメージカラー", lbl_theme: "テーマ", lbl_arc: "成長", lbl_rep: "代表曲",
+      lang_ja: "日本語", lang_zh: "中国語（華語）", lang_en: "英語",
+      origin_annie: "国際 / 西洋", origin_reina: "日本", origin_liora: "台湾",
+      col_white: "白", col_red: "深紅", col_black: "黒",
+      theme_annie: "再生、信念、約束", theme_reina: "待つこと、希望、青春", theme_liora: "思慕、成熟、後悔",
+      voice_annie: "成熟して澄んだメゾソプラノ。低音は抑え、クライマックスで初めて、ひび割れと力強さが同時に現れる。",
+      voice_reina: "スクリーンのそばで、静かに物語を語るような声。繊細で透明、その奥に表に出さない芯の強さがある。",
+      voice_liora: "冷静で重みのある都会的な声。本心に近づくほど言葉は少なくなり、退路を残さない。",
+      arc_annie: "すべての人の運命をひとりで背負うのをやめ、自分も受け止めてもらうことを学ぶ。",
+      arc_reina: "いつも他人を思いやってきた彼女が、自分の願いも未来に置き始める。",
+      arc_liora: "沈黙に決断を委ねるのをやめ、失う前に大切な言葉を伝えることを学ぶ。",
+      lbl_roles: "役どころ", col_grey: "クールグレー", col_navy: "紺", lang_yoshi: "日本語 / 中国語",
+      bd_kael: "1月20日", zod_kael: "水瓶座", bd_yoshiki: "7月15日", zod_yoshiki: "蟹座",
+      origin_kael: "北欧 / 西洋", origin_yoshiki: "日本（台湾と日本の家庭）",
+      theme_kael: "責任、沈黙、背負うこと", theme_yoshiki: "つながり、記憶、物語",
+      voice_kael: "成熟していて、頼れる寡黙な人。言葉ではなく行動で語る。",
+      voice_yoshiki: "穏やかで辛抱強く、親しみやすい。外は静かで、内は温かい。",
+      core_kael: "王子でも、英雄でもない。本当に生きてきた、ひとりの男。",
+      out_kael: "無骨で寡黙。風雪と木に磨かれた人のよう。",
+      in_kael: "父、夫、戦友、見知らぬ人の重みを肩に負う。責任感が強く、それを口にすることは少ない。",
+      core_yoshiki: "日本と台湾をつなぐ橋であり、覚えておくべきひとつひとつの人生をつなぐ橋。",
+      out_yoshiki: "静かで控えめ。第一印象には少し距離がある。",
+      in_yoshiki: "温かくて辛抱強い。いつも他人の物語を自分より先に置く。",
+      leads_h: "彼らは何度も現れる。けれど、同じ人生は繰り返さない。",
+      kael_id: "西洋の男性・40歳前後",
+      kael_world: "英語の楽曲に繰り返し現れる男性。無骨で寡黙で頼れる、本当に嵐をくぐり抜けてきた人のよう。",
+      kael_rule: "彼は決まった恋人でも英雄でもない。曲ごとの人生に合わせて、その物語を背負うのにふさわしい人になる。",
+      kael_roles: ["父", "夫", "戦友", "旅人", "大工", "見知らぬ人"],
+      yoshi_world: "日本生まれ。父は台湾人、母は日本人。母語は日本語で、中国語も流暢。日本と台湾の物語をつなぐ。",
+      yoshi_roles: ["恋人", "兄", "父", "教師", "写真家", "旅人"],
+      leads_note: "Annie は主に Kael と、英語の物語に登場します。Reina と Liora は主に Yoshiki と、日本語や中国語の物語に登場します。文化と物語のうえでの自然な結びつきであり、固定の組み合わせではありません。",
+      works_h: "同じイントロはひとつもない。複製された人生も。",
+      works_sub: "どの曲にも固有の情景、感情の弧、音の個性がある。ジャンルは変わっても、キャラクターの魂は変わらない。",
+      type_single: "シングル · 2026",
+      listen: "配信サービスを選ぶ ↗",
+      latest_lbl: "最新リリース · 2026.12.03", type_xmas: "クリスマス・バラード", latest_desc: "雪の夜、真夜中の鐘を待つふたり。まだ半歩のあいだが埋まらないまま。",
+      btn_tc: "TuneCore で聴く", btn_mv: "YouTube MV", btn_ylv: "YouTube リリックビデオ", btn_ym: "YouTube Music", btn_lv: "リリックビデオ", f_all: "すべて",
+      ai_note: "音楽・歌詞・ビジュアルは AI の支援で制作しています。",
+      works_note: "各プラットフォームでの配信状況は、地域や掲載状況によって異なります。",
+      works_now: "三人のボーカリストはいずれもデビュー済みです。新作はリリース後にこの一覧へ追加します。",
+      links_h: "公式リンク", links_sub: "Kairis Veil の公式チャンネルと作品リンクです。",
+      grp_channels: "チャンネルとアーティストページ", grp_releases: "作品リンク",
+      yt_d: "公式チャンネル（@KairisVeil）", tc_d: "公式アーティストページとディスコグラフィ", am_d: "公式アーティストページ", rel_d: "配信サービスを選んで聴く",
+      contact_h: "物語を持ってきてください。一緒にその声を見つけましょう。",
+      contact_scope: "音楽コラボレーション、取材・メディア、ライセンス、公式名義の確認についてのお問い合わせを受け付けています。",
+      contact_how: "お名前・ご所属、ご用件、関連作品、ご希望の返信方法をご記入ください。",
+      mail_label: "ビジネス用メール", copy_addr: "アドレスをコピー",
+      credits: "アーティスト：Kairis Veil ・ レーベル：Kairis Veil Records",
+      composer_h: "メッセージを整える", composer_note: "ここではテキストを整えるだけで、送信はされません。",
+      c_topic: "用件", opt_collab: "コラボレーション", opt_press: "取材・メディア", opt_license: "ライセンス", opt_verify: "公式名義の確認", opt_other: "その他",
+      c_name: "お名前・ご所属", c_ph_name: "お名前または団体名",
+      c_related: "関連作品", c_ph_related: "例：Back to the Burn",
+      c_reply: "返信方法", c_ph_reply: "例：メールまたは SNS アカウント",
+      c_msg: "メッセージ", c_ph_msg: "ご質問やご提案の内容",
+      c_out: "整えたテキスト", c_copy: "内容をコピー", c_copied: "コピーしました", c_manual: "テキストを選択して、手動でコピーしてください。",
+      c_mail: "メールアプリで開く", c_hint: "メールアプリが開かない場合は、テキストとアドレスをコピーしてご自身で送ってください。"
+    },
+    en: {
+      nav_about: "About", nav_voc: "Members", nav_works: "Works", nav_links: "Links", nav_contact: "Contact",
+      hero_lead: "Kairis Veil sings in three languages through several voices, from quiet ballads to dance tracks, never held to one genre. Every song has its own scene and its own life, held between sound and image.",
+      cta_works: "Enter the works", cta_members: "Meet the members →", soc_all: "All official links →",
+      about_h: "The project",
+      about_bio: "Kairis Veil is a multilingual music project established in 2026, with cinematic storytelling, no fixed genre, and every song free to take its own shape. Songs in English, Japanese and Mandarin connect characters, feeling and image into one world.",
+      about_ai: "Works are made with AI assistance. Creative direction, version selection and production decisions shape each complete project.",
+      p1: "Technique can be grand, but feeling has to be real. Every song begins by finding one irreplaceable moment of a life.",
+      p2: "Scene, light, sound and silence tell the story together. A song is not background. It is a film you cannot see.",
+      p3: "Language and character stay clearly identifiable, while relationships are never fixed. Every life can choose the witness that suits it best.",
+      p4: "Sadness may reach the deepest place, but a crack of light is always left, so people know they can find their way back.",
+      voc_h: "The members",
+      more_open: "Full profile",
+      lbl_out: "On the surface",
+      lbl_in: "Underneath",
+      lbl_img: "Imagery",
+      lbl_life: "Daily life",
+      lbl_bd: "Birthday",
+      lbl_zod: "Sign",
+      lbl_part: "Voice part",
+      bd_annie: "April 30",
+      zod_annie: "Taurus",
+      bd_reina: "March 16",
+      zod_reina: "Pisces",
+      bd_liora: "September 28",
+      zod_liora: "Libra",
+      core_annie: "She is a fire that still stands after it has burned. Through loss after loss, she still chooses to believe in love and in promises.",
+      out_annie: "Mature, composed, quiet. She speaks slowly, watches first, and never takes the spotlight.",
+      in_annie: "Fiercely loyal and good at looking after others. When she is hurt herself, she almost never says so.",
+      core_reina: "She is like dawn, not because she dazzles, but because she is quiet. Even when no one notices, she keeps lighting the way for others.",
+      out_reina: "Gentle, warm and courteous, always with a faint smile.",
+      in_reina: "More stubborn than anyone. Once she decides to wait or to protect, she almost never changes her mind.",
+      core_liora: "She is like the city at night: mature, mysterious, commanding and a little distant, yet underneath she feels more deeply than anyone.",
+      out_liora: "Confident and direct. She knows what she wants and does not like wasting time.",
+      in_liora: "Too proud to back down, and quick to put on a brave face. The more someone matters to her, the harder it is to tell them.",
+      life_annie: ["Writing at night", "Coffee", "Rain", "Unsent letters", "Old photographs"],
+      life_reina: ["Morning walks", "Hot tea", "A diary", "Postcards", "Train stations"],
+      life_liora: ["Night drives", "Black tea", "Vinyl records", "Old films", "Rain"],
+      lbl_lang: "Language", lbl_origin: "Origin", lbl_color: "Signature color", lbl_theme: "Core theme", lbl_arc: "Arc", lbl_rep: "Key releases",
+      lang_ja: "Japanese", lang_zh: "Mandarin", lang_en: "English",
+      origin_annie: "International / Western", origin_reina: "Japan", origin_liora: "Taiwan",
+      col_white: "White", col_red: "Crimson", col_black: "Black",
+      theme_annie: "Rebirth, conviction, promise", theme_reina: "Waiting, hope, youth", theme_liora: "Longing, maturity, regret",
+      voice_annie: "A mature, clear mezzo voice. Restrained in the low register, and only at the climax do the cracks and the strength surface together.",
+      voice_reina: "A voice like someone quietly narrating beside the screen. Delicate and transparent, with a steadiness that never announces itself.",
+      voice_liora: "A cool, weighty urban voice. The closer she gets to the truth, the fewer words she uses, and the less room she leaves to retreat.",
+      arc_annie: "She stops carrying everyone's fate on her own shoulders, and learns to be caught herself.",
+      arc_reina: "After always thinking of others first, she starts putting her own wishes into the future.",
+      arc_liora: "She stops letting silence decide for her, and learns to say what matters before it is too late.",
+      lbl_roles: "Roles", col_grey: "Cool grey", col_navy: "Deep blue", lang_yoshi: "Japanese / Mandarin",
+      bd_kael: "January 20", zod_kael: "Aquarius", bd_yoshiki: "July 15", zod_yoshiki: "Cancer",
+      origin_kael: "Nordic / Western", origin_yoshiki: "Japan (Taiwanese-Japanese family)",
+      theme_kael: "Duty, silence, endurance", theme_yoshiki: "Connection, memory, story",
+      voice_kael: "Mature, reliable, few words. He speaks through what he does.",
+      voice_yoshiki: "Gentle, patient and approachable. Quiet outside, warm within.",
+      core_kael: "Not a prince. Not a hero. A man who has truly lived.",
+      out_kael: "Rugged and silent, like someone worn smooth by wind, snow and wood.",
+      in_kael: "He carries the weight of father, husband, comrade and stranger. His sense of duty is heavy, and he rarely says so.",
+      core_yoshiki: "He is a bridge between Japan and Taiwan, and between every life worth remembering.",
+      out_yoshiki: "Quiet and restrained, with a little distance at first glance.",
+      in_yoshiki: "Warm and patient; he always puts other people's stories before his own.",
+      leads_h: "They return, but never repeat the same life.",
+      kael_id: "Western man, around forty",
+      kael_world: "A recurring male figure in the English songs. Rugged, quiet and reliable, like someone who has actually walked through the storm.",
+      kael_rule: "He is neither a fixed lover nor a hero. In each song, he becomes the person best suited to carry that story.",
+      kael_roles: ["Father", "Husband", "Comrade", "Traveler", "Carpenter", "Stranger"],
+      yoshi_world: "Born in Japan to a Taiwanese father and a Japanese mother. Japanese is his native language and his Chinese is fluent, linking stories from Japan and Taiwan.",
+      yoshi_roles: ["Lover", "Elder brother", "Father", "Teacher", "Photographer", "Traveler"],
+      leads_note: "Annie mostly appears with Kael in English-language stories. Reina and Liora mostly appear with Yoshiki in Japanese and Chinese stories. It is a cultural and narrative understanding, not a fixed pairing.",
+      works_h: "No two songs open the same way, and no life is copied.",
+      works_sub: "Every song has its own scene, emotional arc and sound identity. The genre can change. The character's soul does not.",
+      type_single: "Single · 2026",
+      listen: "Choose a streaming service ↗",
+      latest_lbl: "Latest release · 2026.12.03", type_xmas: "Christmas ballad", latest_desc: "On a snowy night, two people wait for the midnight bells, still half a step apart.",
+      btn_tc: "Listen · TuneCore", btn_mv: "YouTube · MV", btn_ylv: "YouTube · Lyric Video", btn_ym: "YouTube Music", btn_lv: "Lyric Video", f_all: "All",
+      ai_note: "Music, lyrics and visuals are made with AI assistance.",
+      works_note: "Availability on each platform varies by region and listing status.",
+      works_now: "All three vocalists have now released music. New releases will be added here.",
+      links_h: "Official links", links_sub: "Kairis Veil's official channels and release links.",
+      grp_channels: "Channels and artist pages", grp_releases: "Releases",
+      yt_d: "Official channel (@KairisVeil)", tc_d: "Official artist profile and discography", am_d: "Official artist page", rel_d: "Pick a streaming service to listen",
+      contact_h: "Bring a story. Let's find its voice.",
+      contact_scope: "For music collaborations, media, licensing and official identity verification.",
+      contact_how: "Please include your name or organization, the topic of your inquiry, related works, and how you would like us to reply.",
+      mail_label: "Business email", copy_addr: "Copy address",
+      credits: "Artist: Kairis Veil · Label: Kairis Veil Records",
+      composer_h: "Draft your message", composer_note: "This only prepares the text. It does not send anything.",
+      c_topic: "Topic", opt_collab: "Collaboration", opt_press: "Press and interviews", opt_license: "Licensing", opt_verify: "Official identity verification", opt_other: "Other",
+      c_name: "Name / organization", c_ph_name: "Name or organization",
+      c_related: "Related works", c_ph_related: "e.g. Back to the Burn",
+      c_reply: "Preferred reply method", c_ph_reply: "e.g. email or a social account",
+      c_msg: "Message", c_ph_msg: "What you would like to ask or propose",
+      c_out: "Prepared text", c_copy: "Copy message", c_copied: "Copied", c_manual: "Select the text and copy it manually.",
+      c_mail: "Open in mail app", c_hint: "If the mail app does not open, copy the text and the address and send it yourself."
+    }
+  };
+  var META = {
+    zh: { title: "Kairis Veil｜官方網站", desc: "Kairis Veil 官方網站。由 Annie、Reina、Liora、Kael 與 Yoshiki 以英文、日文與華語演唱，不限定曲風、像電影一樣說故事的音樂企劃。可在 TuneCore 與 YouTube 收聽。" },
+    ja: { title: "Kairis Veil｜オフィシャルサイト", desc: "Kairis Veil オフィシャルサイト。Annie、Reina、Liora、Kael、Yoshiki が英語・日本語・中国語で歌う、ジャンルにとらわれない映画のような音楽プロジェクト。TuneCore と YouTube で配信中。" },
+    en: { title: "Kairis Veil | Official Website", desc: "Kairis Veil official website. Songs in English, Japanese and Mandarin by Annie, Reina, Liora, Kael and Yoshiki, told as cinematic stories with no fixed genre. Listen on TuneCore and YouTube." }
+  };
+  var HTMLLANG = { zh: "zh-Hant", ja: "ja", en: "en" };
+  var EMAIL = "kairisveil@gmail.com";
+  var cur = "zh";
+
+  function $(id) { return document.getElementById(id); }
+  var topic = $("c-topic"), nameI = $("c-name"), related = $("c-related"), reply = $("c-reply"), msg = $("c-msg");
+  var out = $("c-out"), mailA = $("c-mail");
+  var timers = {};
+
+  function compose() {
+    var d = D[cur];
+    var opt = topic.options[topic.selectedIndex];
+    var lines = ["Kairis Veil Records | " + (opt ? opt.textContent : "")];
+    if (nameI.value.trim()) lines.push(d.c_name + ": " + nameI.value.trim());
+    if (related.value.trim()) lines.push(d.c_related + ": " + related.value.trim());
+    if (reply.value.trim()) lines.push(d.c_reply + ": " + reply.value.trim());
+    lines.push("");
+    lines.push(msg.value.trim());
+    out.value = lines.join("\n").trim();
+    mailA.setAttribute("href", "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Kairis Veil | " + (opt ? opt.textContent : "")) + "&body=" + encodeURIComponent(out.value));
+  }
+
+  function fillLists(dict) {
+    var lists = document.querySelectorAll("[data-i18n-list]");
+    for (var i = 0; i < lists.length; i++) {
+      var arr = dict[lists[i].getAttribute("data-i18n-list")] || [];
+      lists[i].innerHTML = "";
+      for (var j = 0; j < arr.length; j++) {
+        var li = document.createElement("li");
+        li.textContent = arr[j];
+        lists[i].appendChild(li);
+      }
+    }
+  }
+
+  function apply(lang) {
+    cur = lang;
+    document.documentElement.lang = HTMLLANG[lang];
+    document.title = META[lang].title;
+    var md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute("content", META[lang].desc);
+    var dict = D[lang];
+    var els = document.querySelectorAll("[data-i18n]");
+    for (var i = 0; i < els.length; i++) {
+      var v = dict[els[i].getAttribute("data-i18n")];
+      if (typeof v === "string") els[i].textContent = v;
+    }
+    var phs = document.querySelectorAll("[data-i18n-ph]");
+    for (var j = 0; j < phs.length; j++) {
+      var p = dict[phs[j].getAttribute("data-i18n-ph")];
+      if (p != null) phs[j].setAttribute("placeholder", p);
+    }
+    fillLists(dict);
+    var bs = document.querySelectorAll(".lang button");
+    for (var k = 0; k < bs.length; k++) bs[k].setAttribute("aria-pressed", String(bs[k].getAttribute("data-lang") === lang));
+    $("c-status").textContent = "";
+    $("m-status").textContent = "";
+    compose();
+  }
+
+  function initial() {
+    try { var q = new URLSearchParams(location.search).get("lang"); if (q && D[q]) return q; } catch (e) {}
+    try { var s = localStorage.getItem("kv-lang"); if (s && D[s]) return s; } catch (e) {}
+    var n = (navigator.language || "").toLowerCase();
+    if (n.indexOf("ja") === 0) return "ja";
+    if (n.indexOf("zh") === 0) return "zh";
+    return "en";
+  }
+
+  var langBtns = document.querySelectorAll(".lang button");
+  for (var a = 0; a < langBtns.length; a++) {
+    langBtns[a].addEventListener("click", function () {
+      var l = this.getAttribute("data-lang");
+      try { localStorage.setItem("kv-lang", l); } catch (e) {}
+      try {
+        var u = new URL(location.href);
+        u.searchParams.set("lang", l);
+        history.replaceState(null, "", u.pathname + u.search + u.hash);
+      } catch (e) {}
+      apply(l);
+    });
+  }
+
+  topic.addEventListener("change", compose);
+  [nameI, related, reply, msg].forEach(function (el) { el.addEventListener("input", compose); });
+
+  function flash(id, text) {
+    var el = $(id);
+    el.textContent = text;
+    clearTimeout(timers[id]);
+    timers[id] = setTimeout(function () { el.textContent = ""; }, 2600);
+  }
+  function selectNode(node) {
+    if (node.select) { node.focus(); node.select(); return; }
+    var r = document.createRange();
+    r.selectNodeContents(node);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+  }
+  function copy(text, node, statusId) {
+    function manual() { selectNode(node); flash(statusId, D[cur].c_manual); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { flash(statusId, D[cur].c_copied); }, manual);
+    } else {
+      manual();
+    }
+  }
+
+  $("c-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    compose();
+    copy(out.value, out, "c-status");
+  });
+  $("m-copy").addEventListener("click", function () {
+    copy(EMAIL, $("m-addr"), "m-status");
+  });
+
+  apply(initial());
+})();
+</script>
+<script>
+(function () {
+  var btns = document.querySelectorAll(".filters button");
+  var cards = document.querySelectorAll(".rel");
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener("click", function () {
+      var f = this.getAttribute("data-filter");
+      for (var j = 0; j < btns.length; j++) btns[j].setAttribute("aria-pressed", String(btns[j] === this));
+      for (var k = 0; k < cards.length; k++) {
+        if (f === "all" || cards[k].getAttribute("data-singer") === f) cards[k].removeAttribute("hidden");
+        else cards[k].setAttribute("hidden", "");
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
