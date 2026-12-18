@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kairis Veil｜官方網站</title>
-<meta name="description" content="Kairis Veil 官方網站。由 Annie、Reina、Liora、Kael 與 Yoshiki 以英文、日文與華語演唱，不限定曲風、像電影一樣說故事的音樂企劃。可在 TuneCore 與 YouTube 收聽。">
+<meta name="description" content="Kairis Veil 官方網站。由 Annie、Reina、Liora 以英文、日文與華語演唱，不限定曲風、像電影一樣說故事的音樂企劃。可在 Spotify、Apple Music、TuneCore 與 YouTube 收聽。">
 <meta name="theme-color" content="#0b0908">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kairis Veil">
@@ -27,6 +27,27 @@
 <link rel="alternate" hreflang="ja" href="https://kairisveil.github.io/?lang=ja">
 <link rel="alternate" hreflang="en" href="https://kairisveil.github.io/?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://kairisveil.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "Kairis Veil",
+  "url": "https://kairisveil.github.io/",
+  "logo": "https://kairisveil.github.io/img/logo-kv.jpg",
+  "image": "https://kairisveil.github.io/img/og-image.jpg",
+  "foundingDate": "2026",
+  "email": "kairisveil@gmail.com",
+  "sameAs": [
+    "https://www.youtube.com/channel/UC-LPzK1A-a9gQgeLnASNkFg",
+    "https://www.tunecore.co.jp/artists/KairisVeil",
+    "https://music.apple.com/jp/artist/6823884744",
+    "https://open.spotify.com/artist/7dglXRCMCTws8lzkn2nUQ4",
+    "https://www.instagram.com/kairisveil/",
+    "https://x.com/kairisveil",
+    "https://www.tiktok.com/@kairis.veil"
+  ]
+}
+</script>
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="img/icon-192.png" type="image/png" sizes="192x192">
@@ -36,7 +57,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@300;400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+JP:wght@500;600&family=Noto+Serif+TC:wght@500;600&display=swap">
 <style>
-/* Layout: a black proscenium. Wordmark and a three-cover triptych open the page, each vocalist gets a full-width band tinted in her own colour, story leads and official links follow as quiet text sections. */
+/* Layout: a black proscenium. Wordmark and a three-cover triptych open the page, each vocalist gets a full-width band tinted in her own colour, official links follow as quiet text sections. */
 :root {
   --ink: #0b0908;
   --ink-2: #14100d;
@@ -216,25 +237,8 @@ h2.title {
 }
 .hero-copy { min-width: 0; }
 .eyebrow { margin-bottom: 14px; letter-spacing: 0.18em; }
-.wordmark {
-  font-family: var(--f-display);
-  font-style: italic;
-  font-weight: 500;
-  font-size: clamp(3.2rem, 12vw, 6.8rem);
-  line-height: 1;
-  letter-spacing: 0.01em;
-  color: var(--gold);
-  background: linear-gradient(100deg, var(--gold-lo) 0%, var(--gold) 28%, var(--gold-hi) 46%, var(--gold) 64%, var(--gold-lo) 100%);
-  background-size: 220% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: sheen 9s ease-in-out infinite alternate;
-  padding-bottom: 0.08em;
-}
-@keyframes sheen { from { background-position: 0% 0; } to { background-position: 100% 0; } }
-.wordmark { background: none; animation: none; padding: 0; line-height: 0; }
-.wordmark img { width: 100%; max-width: 460px; height: auto; mix-blend-mode: screen; margin-left: clamp(-24px, -3vw, 0px); }
+.wordmark { line-height: 0; }
+.wordmark img { width: 100%; max-width: 460px; height: auto; margin-left: clamp(-24px, -3vw, 0px); }
 .tagline {
   margin-top: 22px;
   font-family: var(--f-display);
@@ -401,7 +405,6 @@ h2.title {
   padding-bottom: 1px;
 }
 .rep a:hover { border-bottom-color: var(--acc); }
-.rep .soon { margin-top: 6px; color: var(--mute); font-size: 0.9rem; }
 
 
 .more { margin-top: 26px; border-top: 1px solid color-mix(in srgb, var(--acc) 30%, transparent); }
@@ -437,63 +440,13 @@ h2.title {
 .more .blk { margin-top: 18px; }
 .more .blk .tags { margin-top: 6px; }
 
-/* ---------- story leads ---------- */
-.leads { padding-block: clamp(56px, 9vw, 104px); border-top: 1px solid var(--line); background: var(--ink-2); --acc: var(--gold); }
-.leads .title { margin-top: 12px; max-width: 18em; }
-.lead-grid { margin-top: 36px; display: grid; gap: 40px clamp(28px, 6vw, 80px); }
-@media (min-width: 860px) { .lead-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.lead-card { border-top: 1px solid var(--gold-lo); padding-top: 22px; min-width: 0; }
-.lead-card h3 {
-  margin-top: 4px;
-  font-family: var(--f-display);
-  font-weight: 500;
-  font-size: clamp(2rem, 5vw, 2.8rem);
-  line-height: 1.1;
-}
-.lead-card p.role { margin-top: 2px; color: var(--acc); }
-.lead-kael { --acc: var(--kael); border-top-color: var(--kael); background: linear-gradient(180deg, rgba(154, 163, 173, 0.10), transparent 40%); }
-.lead-yoshiki { --acc: var(--yoshiki); border-top-color: var(--yoshiki); background: linear-gradient(180deg, rgba(34, 58, 112, 0.30), transparent 40%); }
-.lead-kael .lead-photo { outline-color: var(--kael-lo); }
-.lead-yoshiki .lead-photo { outline-color: var(--yoshiki-base); }
-.lead-photo { width: 100%; max-width: 300px; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; outline: 1px solid var(--line); margin-bottom: 18px; }
-.lead-card p { margin-top: 14px; color: #d3cabb; max-width: 32em; }
-.lead-card p.mute { color: var(--mute); }
-.leads .note { margin-top: 36px; max-width: 40em; color: var(--mute); font-size: 0.92rem; }
-
 /* ---------- works ---------- */
 .works { padding-block: clamp(56px, 9vw, 112px); border-top: 1px solid var(--line); }
 .works .title { margin-top: 12px; max-width: 20em; }
-.programme { margin-top: 32px; border-top: 1px solid var(--line); }
-.work {
-  display: grid;
-  gap: 14px 40px;
-  padding-block: 26px;
-  border-bottom: 1px solid var(--line);
-  align-items: center;
-}
-@media (min-width: 760px) { .work { grid-template-columns: minmax(0, 1fr) 17rem; } }
-.work-title {
-  font-family: var(--f-display);
-  font-weight: 500;
-  font-size: clamp(1.8rem, 4.4vw, 2.7rem);
-  line-height: 1.12;
-  overflow-wrap: anywhere;
-}
-.work-meta { display: flex; flex-direction: column; gap: 2px; font-size: 0.88rem; color: var(--mute); min-width: 0; }
-@media (min-width: 760px) { .work-meta { align-items: flex-end; text-align: right; } }
 .who { display: inline-flex; align-items: center; gap: 9px; color: var(--pearl); font-weight: 500; letter-spacing: 0.06em; }
 .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
 .dot-annie { background: var(--annie); }
 .dot-reina { background: var(--reina); }
-.dot-kv { background: var(--gold-lo); }
-.listen {
-  margin-top: 8px;
-  color: var(--gold-hi);
-  border-bottom: 1px solid var(--gold-lo);
-  padding-bottom: 2px;
-  letter-spacing: 0.06em;
-}
-.listen:hover { border-bottom-color: var(--gold-hi); }
 .works .foot-note { margin-top: 18px; color: var(--mute); font-size: 0.86rem; }
 
 
@@ -588,7 +541,6 @@ footer .brand { color: var(--pearl); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .wordmark { animation: none; }
 }
 </style>
 </head>
@@ -621,7 +573,7 @@ footer .brand { color: var(--pearl); }
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="label eyebrow">Multilingual · Multi-genre · Kairis Veil Records · Established 2026</p>
-        <h1 class="wordmark"><img src="img/logo-wordmark.jpg" width="1000" height="920" alt="Kairis Veil"></h1>
+        <h1 class="wordmark"><img src="img/logo-wordmark.webp" width="920" height="846" alt="Kairis Veil" fetchpriority="high"></h1>
         <p class="tagline">Every voice carries a story.</p>
         <p class="lead" data-i18n="hero_lead">Kairis Veil 以三種語言、多位歌者，唱沉靜的抒情，也唱舞曲，不被單一曲風限定。每首歌都有自己的場景與人生，在聲音與影像之間留下重量。</p>
         <div class="cta">
@@ -632,6 +584,7 @@ footer .brand { color: var(--pearl); }
           <a href="https://www.youtube.com/channel/UC-LPzK1A-a9gQgeLnASNkFg" target="_blank" rel="noopener">YouTube ↗</a>
           <a href="https://www.tunecore.co.jp/artists/KairisVeil" target="_blank" rel="noopener">TuneCore ↗</a>
           <a href="https://music.apple.com/jp/artist/6823884744" target="_blank" rel="noopener">Apple Music ↗</a>
+          <a href="https://open.spotify.com/artist/7dglXRCMCTws8lzkn2nUQ4" target="_blank" rel="noopener">Spotify ↗</a>
           <a href="#links" data-i18n="soc_all">所有官方連結 →</a>
         </div>
       </div>
@@ -738,7 +691,7 @@ footer .brand { color: var(--pearl); }
           
           <div class="rep">
             <p class="mini" data-i18n="lbl_rep">代表作</p>
-            <ul><li><a href="https://linkco.re/5AqnCv8z" target="_blank" rel="noopener">Before the Bell ↗</a></li><li><a href="https://linkco.re/VZbPnsFd" target="_blank" rel="noopener">三年日記 ↗</a></li><li><a href="https://linkco.re/a9TFAF0f" target="_blank" rel="noopener">ただいま ↗</a></li><li><a href="https://linkco.re/3SS473hM" target="_blank" rel="noopener">WHITE ↗</a></li></ul>
+            <ul><li><a href="https://www.youtube.com/watch?v=s87-MZ2iuvE" target="_blank" rel="noopener">秘密あかし ↗</a></li><li><a href="https://linkco.re/5AqnCv8z" target="_blank" rel="noopener">Before the Bell ↗</a></li><li><a href="https://linkco.re/VZbPnsFd" target="_blank" rel="noopener">三年日記 ↗</a></li><li><a href="https://linkco.re/a9TFAF0f" target="_blank" rel="noopener">ただいま ↗</a></li><li><a href="https://linkco.re/3SS473hM" target="_blank" rel="noopener">WHITE ↗</a></li></ul>
           </div>
           <details class="more">
             <summary data-i18n="more_open">展開詳細資料</summary>
@@ -871,27 +824,19 @@ footer .brand { color: var(--pearl); }
     </article>
   </section>
 
-  <section class="leads" id="story-leads">
-    <div class="wrap">
-      <p class="label">Story pairing</p>
-      <p class="note" data-i18n="leads_note"></p>
-    </div>
-  </section>
-
   <section class="works" id="works">
     <div class="wrap">
       <p class="label">Official releases · Kairis Veil Records</p>
       <h2 class="title" data-i18n="works_h">沒有同一種前奏，也沒有被複製的人生。</h2>
       <p class="sub-line" data-i18n="works_sub">每首歌都有自己的場景、情感弧線與聲音辨識。曲風可以改變，角色的靈魂不會。</p>
       <div class="latest">
-        <!-- TuneCore 的 linkco.re 連結出來後：下一行封面的連結換成 TuneCore 連結，再照下面按鈕旁的註解加上 TuneCore 按鈕 -->
         <a class="latest-cv" href="https://www.youtube.com/watch?v=s87-MZ2iuvE" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-himitsu.jpg" width="480" height="480" alt=""></a>
         <div class="latest-copy">
           <p class="mini" data-i18n="latest_lbl">最新發行 · 2026.12.18</p>
           <h3 class="latest-title" lang="ja">秘密あかし</h3>
           <p class="rel-meta"><span class="who"><i class="dot dot-reina"></i>Reina</span><span class="sep">·</span><span data-i18n="lang_ja">日文</span><span class="sep">·</span><span data-i18n="type_enkarock">演歌搖滾</span></p>
           <p class="latest-desc" data-i18n="latest_desc">誰都假裝沒看見，卻都在偷偷品嚐別人說不出口的祕密，連她也不例外。</p>
-          <div class="rel-actions"><!-- TuneCore 連結出來後，把這段貼在 YouTube MV 按鈕前面：<a class="pill tc big" href="【TuneCore 連結】" target="_blank" rel="noopener" aria-label="TuneCore: 秘密あかし" data-i18n="btn_tc">TuneCore 串流</a> --><a class="pill yt big" href="https://www.youtube.com/watch?v=s87-MZ2iuvE" target="_blank" rel="noopener" aria-label="YouTube MV: 秘密あかし" data-i18n="btn_mv">YouTube MV</a></div>
+          <div class="rel-actions"><a class="pill yt big" href="https://www.youtube.com/watch?v=s87-MZ2iuvE" target="_blank" rel="noopener" aria-label="YouTube MV: 秘密あかし" data-i18n="btn_mv">YouTube MV</a></div>
         </div>
       </div>
 
@@ -902,25 +847,12 @@ footer .brand { color: var(--pearl); }
         <button type="button" data-filter="liora" aria-pressed="false">Liora</button>
       </div>
       <ul class="rel-grid">
-        <!--
-          新作範本：複製下面整段 <li> 貼到這一行下面（最新的放最上面），把【】裡的內容換掉；
-          封面圖放進 img/ 資料夾（建議 480x480 的 jpg）。
-          data-singer 填 annie / reina / liora；lang_xx 填 lang_ja / lang_zh / lang_en。
-        <li class="rel" data-singer="【reina】">
-          <a class="cv" href="【TuneCore 連結】" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/【封面檔名】.jpg" width="480" height="480" loading="lazy" alt=""></a>
-          <div class="rel-body">
-            <h3 class="rel-title" lang="ja">【歌名】</h3>
-            <p class="rel-meta"><span class="who"><i class="dot dot-reina"></i>Reina</span><span class="sep">·</span><span data-i18n="lang_ja">語言</span><span class="sep">·</span><time>【2026.12.18】</time></p>
-            <div class="rel-actions"><a class="pill tc" href="【TuneCore 連結】" target="_blank" rel="noopener" aria-label="TuneCore: 【歌名】" data-i18n="btn_tc">TuneCore 串流</a><a class="pill yt" href="【YouTube 連結】" target="_blank" rel="noopener" aria-label="YouTube MV: 【歌名】" data-i18n="btn_mv">YouTube MV</a></div>
-          </div>
-        </li>
-        -->
         <li class="rel" data-singer="reina">
           <a class="cv" href="https://www.youtube.com/watch?v=s87-MZ2iuvE" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cover-himitsu.jpg" width="480" height="480" loading="lazy" alt=""></a>
           <div class="rel-body">
             <h3 class="rel-title" lang="ja">秘密あかし</h3>
             <p class="rel-meta"><span class="who"><i class="dot dot-reina"></i>Reina</span><span class="sep">·</span><span data-i18n="lang_ja">語言</span><span class="sep">·</span><time>2026.12.18</time></p>
-            <div class="rel-actions"><!-- TuneCore 連結出來後，把這段貼在 YouTube MV 按鈕前面，並把上面封面的連結也換掉：<a class="pill tc" href="【TuneCore 連結】" target="_blank" rel="noopener" aria-label="TuneCore: 秘密あかし" data-i18n="btn_tc">TuneCore 串流</a> --><a class="pill yt" href="https://www.youtube.com/watch?v=s87-MZ2iuvE" target="_blank" rel="noopener" aria-label="YouTube MV: 秘密あかし" data-i18n="btn_mv">YouTube MV</a></div>
+            <div class="rel-actions"><a class="pill yt" href="https://www.youtube.com/watch?v=s87-MZ2iuvE" target="_blank" rel="noopener" aria-label="YouTube MV: 秘密あかし" data-i18n="btn_mv">YouTube MV</a></div>
           </div>
         </li>
         <li class="rel" data-singer="reina">
@@ -1028,7 +960,6 @@ footer .brand { color: var(--pearl); }
           </div>
         </li>
       </ul>
-      <p class="foot-note" data-i18n="works_now">三位主唱皆已發行作品，新作發行後會加入此列表。</p>
       <p class="foot-note" data-i18n="works_note">各平台是否上架，依地區與上架狀態而異。</p>
     </div>
   </section>
@@ -1203,26 +1134,17 @@ footer .brand { color: var(--pearl); }
       core_yoshiki: "他是一座橋，連著日本與台灣，也連著每一段值得被記住的人生。",
       out_yoshiki: "安靜、克制，第一眼帶著一點距離。",
       in_yoshiki: "溫暖而有耐心，總把別人的故事放在自己前面。",
-      leads_h: "他們反覆出現，卻不重複同一種人生。",
-      kael_id: "西方男性・約四十歲",
-      kael_world: "英文歌曲中反覆出現的男性角色。粗獷、沉默、可靠，像真正走過風暴的人。",
-      kael_rule: "他不是固定戀人，也不是英雄。他依每首歌的人生，成為最適合承受那段故事的人。",
       kael_roles: ["父親", "丈夫", "戰友", "旅人", "木匠", "陌生人"],
-      yoshi_world: "出生於日本；父親是台灣人、母親是日本人。日文是母語，中文流利，連結日本與台灣的故事。",
       yoshi_roles: ["戀人", "哥哥", "父親", "老師", "攝影師", "旅人"],
-      leads_note: "Annie 多與 Kael 出現在英文歌的故事裡；Reina 與 Liora 多與 Yoshiki 出現在日文與中文的故事裡。這是文化與敘事上的默契，不是固定配對。",
       works_h: "沒有同一種前奏，也沒有被複製的人生。",
       works_sub: "每首歌都有自己的場景、情感弧線與聲音辨識。曲風可以改變，角色的靈魂不會。",
-      type_single: "單曲 · 2026",
-      listen: "選擇串流平台 ↗",
-      latest_lbl: "最新發行 · 2026.12.18", type_xmas: "聖誕情歌", type_enkarock: "演歌搖滾", latest_desc: "誰都假裝沒看見，卻都在偷偷品嚐別人說不出口的祕密，連她也不例外。",
+      latest_lbl: "最新發行 · 2026.12.18", type_enkarock: "演歌搖滾", latest_desc: "誰都假裝沒看見，卻都在偷偷品嚐別人說不出口的祕密，連她也不例外。",
       btn_tc: "TuneCore 串流", btn_mv: "YouTube MV", btn_ylv: "YouTube 歌詞影片", btn_ym: "YouTube Music", btn_lv: "歌詞影片", f_all: "全部",
       ai_note: "音樂、歌詞與視覺以 AI 輔助製作。",
       works_note: "各平台是否上架，依地區與上架狀態而異。",
-      works_now: "三位主唱皆已發行作品，新作發行後會加入此列表。",
       links_h: "官方連結", links_sub: "以下是 Kairis Veil 的官方頻道與社群。",
-      grp_channels: "頻道與藝人頁", grp_releases: "作品連結",
-      yt_d: "官方頻道（@KairisVeil）", tc_d: "官方藝人頁與作品列表", am_d: "官方藝人頁", rel_d: "選擇串流平台收聽",
+      grp_channels: "頻道與藝人頁", 
+      yt_d: "官方頻道（@KairisVeil）", tc_d: "官方藝人頁與作品列表", am_d: "官方藝人頁", 
       contact_h: "帶一個故事來，我們一起為它找到聲音。",
       contact_scope: "受理音樂合作、媒體、授權與官方身分查核。",
       contact_how: "來信請註明姓名／單位、事由、相關作品，以及回覆方式。",
@@ -1298,26 +1220,17 @@ footer .brand { color: var(--pearl); }
       core_yoshiki: "日本と台湾をつなぐ橋であり、覚えておくべきひとつひとつの人生をつなぐ橋。",
       out_yoshiki: "静かで控えめ。第一印象には少し距離がある。",
       in_yoshiki: "温かくて辛抱強い。いつも他人の物語を自分より先に置く。",
-      leads_h: "彼らは何度も現れる。けれど、同じ人生は繰り返さない。",
-      kael_id: "西洋の男性・40歳前後",
-      kael_world: "英語の楽曲に繰り返し現れる男性。無骨で寡黙で頼れる、本当に嵐をくぐり抜けてきた人のよう。",
-      kael_rule: "彼は決まった恋人でも英雄でもない。曲ごとの人生に合わせて、その物語を背負うのにふさわしい人になる。",
       kael_roles: ["父", "夫", "戦友", "旅人", "大工", "見知らぬ人"],
-      yoshi_world: "日本生まれ。父は台湾人、母は日本人。母語は日本語で、中国語も流暢。日本と台湾の物語をつなぐ。",
       yoshi_roles: ["恋人", "兄", "父", "教師", "写真家", "旅人"],
-      leads_note: "Annie は主に Kael と、英語の物語に登場します。Reina と Liora は主に Yoshiki と、日本語や中国語の物語に登場します。文化と物語のうえでの自然な結びつきであり、固定の組み合わせではありません。",
       works_h: "同じイントロはひとつもない。複製された人生も。",
       works_sub: "どの曲にも固有の情景、感情の弧、音の個性がある。ジャンルは変わっても、キャラクターの魂は変わらない。",
-      type_single: "シングル · 2026",
-      listen: "配信サービスを選ぶ ↗",
-      latest_lbl: "最新リリース · 2026.12.18", type_xmas: "クリスマス・バラード", type_enkarock: "演歌ロック", latest_desc: "見て見ぬふりの観測者たち。誰かの言えない秘密を味わっているのは、私も同じ。",
+      latest_lbl: "最新リリース · 2026.12.18", type_enkarock: "演歌ロック", latest_desc: "見て見ぬふりの観測者たち。誰かの言えない秘密を味わっているのは、私も同じ。",
       btn_tc: "TuneCore で聴く", btn_mv: "YouTube MV", btn_ylv: "YouTube リリックビデオ", btn_ym: "YouTube Music", btn_lv: "リリックビデオ", f_all: "すべて",
       ai_note: "音楽・歌詞・ビジュアルは AI の支援で制作しています。",
       works_note: "各プラットフォームでの配信状況は、地域や掲載状況によって異なります。",
-      works_now: "三人のボーカリストはいずれもデビュー済みです。新作はリリース後にこの一覧へ追加します。",
-      links_h: "公式リンク", links_sub: "Kairis Veil の公式チャンネルと作品リンクです。",
-      grp_channels: "チャンネルとアーティストページ", grp_releases: "作品リンク",
-      yt_d: "公式チャンネル（@KairisVeil）", tc_d: "公式アーティストページとディスコグラフィ", am_d: "公式アーティストページ", rel_d: "配信サービスを選んで聴く",
+      links_h: "公式リンク", links_sub: "Kairis Veil の公式チャンネルと SNS です。",
+      grp_channels: "チャンネルとアーティストページ", 
+      yt_d: "公式チャンネル（@KairisVeil）", tc_d: "公式アーティストページとディスコグラフィ", am_d: "公式アーティストページ", 
       contact_h: "物語を持ってきてください。一緒にその声を見つけましょう。",
       contact_scope: "音楽コラボレーション、取材・メディア、ライセンス、公式名義の確認についてのお問い合わせを受け付けています。",
       contact_how: "お名前・ご所属、ご用件、関連作品、ご希望の返信方法をご記入ください。",
@@ -1393,26 +1306,17 @@ footer .brand { color: var(--pearl); }
       core_yoshiki: "He is a bridge between Japan and Taiwan, and between every life worth remembering.",
       out_yoshiki: "Quiet and restrained, with a little distance at first glance.",
       in_yoshiki: "Warm and patient; he always puts other people's stories before his own.",
-      leads_h: "They return, but never repeat the same life.",
-      kael_id: "Western man, around forty",
-      kael_world: "A recurring male figure in the English songs. Rugged, quiet and reliable, like someone who has actually walked through the storm.",
-      kael_rule: "He is neither a fixed lover nor a hero. In each song, he becomes the person best suited to carry that story.",
       kael_roles: ["Father", "Husband", "Comrade", "Traveler", "Carpenter", "Stranger"],
-      yoshi_world: "Born in Japan to a Taiwanese father and a Japanese mother. Japanese is his native language and his Chinese is fluent, linking stories from Japan and Taiwan.",
       yoshi_roles: ["Lover", "Elder brother", "Father", "Teacher", "Photographer", "Traveler"],
-      leads_note: "Annie mostly appears with Kael in English-language stories. Reina and Liora mostly appear with Yoshiki in Japanese and Chinese stories. It is a cultural and narrative understanding, not a fixed pairing.",
       works_h: "No two songs open the same way, and no life is copied.",
       works_sub: "Every song has its own scene, emotional arc and sound identity. The genre can change. The character's soul does not.",
-      type_single: "Single · 2026",
-      listen: "Choose a streaming service ↗",
-      latest_lbl: "Latest release · 2026.12.18", type_xmas: "Christmas ballad", type_enkarock: "Enka rock", latest_desc: "Everyone looks away, yet everyone savors the secrets no one can say aloud. She is no exception.",
+      latest_lbl: "Latest release · 2026.12.18", type_enkarock: "Enka rock", latest_desc: "Everyone looks away, yet everyone savors the secrets no one can say aloud. She is no exception.",
       btn_tc: "Listen · TuneCore", btn_mv: "YouTube · MV", btn_ylv: "YouTube · Lyric Video", btn_ym: "YouTube Music", btn_lv: "Lyric Video", f_all: "All",
       ai_note: "Music, lyrics and visuals are made with AI assistance.",
       works_note: "Availability on each platform varies by region and listing status.",
-      works_now: "All three vocalists have now released music. New releases will be added here.",
-      links_h: "Official links", links_sub: "Kairis Veil's official channels and release links.",
-      grp_channels: "Channels and artist pages", grp_releases: "Releases",
-      yt_d: "Official channel (@KairisVeil)", tc_d: "Official artist profile and discography", am_d: "Official artist page", rel_d: "Pick a streaming service to listen",
+      links_h: "Official links", links_sub: "Kairis Veil's official channels and social accounts.",
+      grp_channels: "Channels and artist pages", 
+      yt_d: "Official channel (@KairisVeil)", tc_d: "Official artist profile and discography", am_d: "Official artist page", 
       contact_h: "Bring a story. Let's find its voice.",
       contact_scope: "For music collaborations, media, licensing and official identity verification.",
       contact_how: "Please include your name or organization, the topic of your inquiry, related works, and how you would like us to reply.",
@@ -1429,9 +1333,9 @@ footer .brand { color: var(--pearl); }
     }
   };
   var META = {
-    zh: { title: "Kairis Veil｜官方網站", desc: "Kairis Veil 官方網站。由 Annie、Reina、Liora、Kael 與 Yoshiki 以英文、日文與華語演唱，不限定曲風、像電影一樣說故事的音樂企劃。可在 TuneCore 與 YouTube 收聽。" },
-    ja: { title: "Kairis Veil｜オフィシャルサイト", desc: "Kairis Veil オフィシャルサイト。Annie、Reina、Liora、Kael、Yoshiki が英語・日本語・中国語で歌う、ジャンルにとらわれない映画のような音楽プロジェクト。TuneCore と YouTube で配信中。" },
-    en: { title: "Kairis Veil | Official Website", desc: "Kairis Veil official website. Songs in English, Japanese and Mandarin by Annie, Reina, Liora, Kael and Yoshiki, told as cinematic stories with no fixed genre. Listen on TuneCore and YouTube." }
+    zh: { title: "Kairis Veil｜官方網站", desc: "Kairis Veil 官方網站。由 Annie、Reina、Liora 以英文、日文與華語演唱，不限定曲風、像電影一樣說故事的音樂企劃。可在 Spotify、Apple Music、TuneCore 與 YouTube 收聽。" },
+    ja: { title: "Kairis Veil｜オフィシャルサイト", desc: "Kairis Veil オフィシャルサイト。Annie、Reina、Liora が英語・日本語・中国語で歌う、ジャンルにとらわれない映画のような音楽プロジェクト。Spotify、Apple Music、TuneCore、YouTube で配信中。" },
+    en: { title: "Kairis Veil | Official Website", desc: "Kairis Veil official website. Songs in English, Japanese and Mandarin by Annie, Reina and Liora, told as cinematic stories with no fixed genre. Listen on Spotify, Apple Music, TuneCore and YouTube." }
   };
   var HTMLLANG = { zh: "zh-Hant", ja: "ja", en: "en" };
   var EMAIL = "kairisveil@gmail.com";
@@ -1474,6 +1378,13 @@ footer .brand { color: var(--pearl); }
     document.title = META[lang].title;
     var md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute("content", META[lang].desc);
+    var hasQ = false;
+    try { hasQ = new URLSearchParams(location.search).has("lang"); } catch (e) {}
+    var canon = "https://kairisveil.github.io/" + (hasQ ? "?lang=" + lang : "");
+    var cl = document.querySelector('link[rel="canonical"]');
+    if (cl) cl.setAttribute("href", canon);
+    var ou = document.querySelector('meta[property="og:url"]');
+    if (ou) ou.setAttribute("content", canon);
     var dict = D[lang];
     var els = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < els.length; i++) {
