@@ -536,10 +536,10 @@ form { margin-top: 20px; display: grid; gap: 16px; min-width: 0; }
 .hint { color: var(--mute); font-size: 0.82rem; }
 
 footer { border-top: 1px solid var(--line); padding-block: 34px max(34px, env(safe-area-inset-bottom, 0px)); }
-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; font-size: 0.82rem; color: var(--mute); }
+footer .wrap { padding-right: max(76px, env(safe-area-inset-right, 0px)); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; font-size: 0.82rem; color: var(--mute); }
 footer .brand { color: var(--pearl); }
 
-/* ---------- floating tools (back / share / top) ---------- */
+/* ---------- floating tools (back / top) ---------- */
 .fab {
   position: fixed;
   right: max(14px, env(safe-area-inset-right, 0px));
@@ -569,26 +569,10 @@ footer .brand { color: var(--pearl); }
 .fab svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .fab .to-top.off { opacity: 0; transform: translateY(8px); pointer-events: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.toast {
-  position: fixed;
-  left: 50%;
-  bottom: max(24px, calc(env(safe-area-inset-bottom, 0px) + 16px));
-  transform: translate(-50%, 10px);
-  z-index: 26;
-  padding: 9px 16px;
-  background: var(--ink-a);
-  border: 1px solid var(--gold-lo);
-  color: var(--gold-hi);
-  font-size: 0.86rem;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity .25s ease, transform .25s ease;
-}
-.toast.on { opacity: 1; transform: translate(-50%, 0); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .fab button, .toast { transition: none; }
+  .fab button { transition: none; }
 }
 </style>
 </head>
@@ -1545,27 +1529,20 @@ footer .brand { color: var(--pearl); }
   <button type="button" class="go-back" id="fab-back" hidden>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span class="sr" id="fab-back-l">返回上一頁</span>
   </button>
-  <button type="button" class="share" id="fab-share">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 8l4-4 4 4"/><path d="M6 12v7a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-7"/></svg><span class="sr" id="fab-share-l">分享這個網站</span>
-  </button>
   <button type="button" class="to-top off" id="fab-top">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg><span class="sr" id="fab-top-l">回到最上方</span>
   </button>
 </div>
-<div class="toast" id="fab-toast" role="status" aria-live="polite"></div>
 <script>
 (function () {
   var L = {
-    zh: { back: "返回上一頁", share: "分享這個網站", top: "回到最上方", copied: "已複製網站連結", manual: "請長按網址列複製連結" },
-    ja: { back: "前のページに戻る", share: "このサイトをシェア", top: "ページの先頭へ", copied: "リンクをコピーしました", manual: "アドレスバーからリンクをコピーしてください" },
-    en: { back: "Go back", share: "Share this site", top: "Back to top", copied: "Link copied", manual: "Copy the link from the address bar" }
+    zh: { back: "返回上一頁", top: "回到最上方" },
+    ja: { back: "前のページに戻る", top: "ページの先頭へ" },
+    en: { back: "Go back", top: "Back to top" }
   };
   var root = document.documentElement;
   var back = document.getElementById("fab-back");
-  var share = document.getElementById("fab-share");
   var top = document.getElementById("fab-top");
-  var toast = document.getElementById("fab-toast");
-  var toastTimer;
 
   function langKey() {
     var l = (root.lang || "").toLowerCase();
@@ -1575,7 +1552,7 @@ footer .brand { color: var(--pearl); }
   }
   function label() {
     var t = L[langKey()];
-    [[back, "back", "fab-back-l"], [share, "share", "fab-share-l"], [top, "top", "fab-top-l"]].forEach(function (x) {
+    [[back, "back", "fab-back-l"], [top, "top", "fab-top-l"]].forEach(function (x) {
       x[0].setAttribute("aria-label", t[x[1]]);
       x[0].setAttribute("title", t[x[1]]);
       document.getElementById(x[2]).textContent = t[x[1]];
@@ -1585,12 +1562,6 @@ footer .brand { color: var(--pearl); }
   if (window.MutationObserver) new MutationObserver(label).observe(root, { attributes: true, attributeFilter: ["lang"] });
 
   function calm() { return !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches); }
-  function say(key) {
-    toast.textContent = L[langKey()][key];
-    toast.classList.add("on");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { toast.classList.remove("on"); }, 2400);
-  }
 
   /* In-page links replace the address instead of adding history,
      so "back" leaves the site rather than jumping between sections. */
@@ -1608,19 +1579,6 @@ footer .brand { color: var(--pearl); }
   /* Back: only shown when this tab has a page to go back to. */
   if (history.length > 1) back.hidden = false;
   back.addEventListener("click", function () { history.back(); });
-
-  share.addEventListener("click", function () {
-    var url = location.origin + location.pathname + location.search;
-    if (navigator.share) {
-      navigator.share({ title: document.title, url: url }).catch(function () {});
-      return;
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(function () { say("copied"); }, function () { say("manual"); });
-    } else {
-      say("manual");
-    }
-  });
 
   function onScroll() {
     var y = window.pageYOffset || root.scrollTop;
