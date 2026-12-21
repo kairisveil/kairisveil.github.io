@@ -166,6 +166,19 @@ h2.title {
   text-transform: uppercase;
 }
 .brand img { width: 32px; height: auto; flex: none; mix-blend-mode: screen; }
+.brand-name { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.brand-name > span { margin-right: -0.34em; }
+.brand .orn { width: 17px; height: 12px; flex: none; color: var(--gold); fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 400px) {
+  .brand { gap: 8px; letter-spacing: 0.24em; }
+  .brand-name { gap: 4px; }
+  .brand-name > span { margin-right: -0.24em; }
+  .brand .orn { width: 13px; height: 10px; }
+  .site .lang button { padding-inline: 6px; }
+}
+@media (max-width: 340px) {
+  .brand .orn { display: none; }
+}
 .nav {
   grid-area: nav;
   display: flex;
@@ -581,7 +594,7 @@ footer .brand { color: var(--pearl); }
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Kairis Veil">
       <img src="img/logo-kv.jpg" width="240" height="251" alt="">
-      Kairis Veil
+      <span class="brand-name"><svg class="orn" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><path d="M23 8C18 8 14.5 3.5 9.5 3.5 5.5 3.5 3 6.2 3.6 8.9c.6 2.6 4.2 3 5 .8.7-1.9-1.3-3.2-2.7-2"/><path d="M23 8c-4.6 0-7.5 4.2-11.5 4.6"/><path d="M13 8h-1.6"/></svg><span>Kairis Veil</span><svg class="orn" viewBox="0 0 24 16" style="transform:scaleX(-1)" aria-hidden="true" focusable="false"><path d="M23 8C18 8 14.5 3.5 9.5 3.5 5.5 3.5 3 6.2 3.6 8.9c.6 2.6 4.2 3 5 .8.7-1.9-1.3-3.2-2.7-2"/><path d="M23 8c-4.6 0-7.5 4.2-11.5 4.6"/><path d="M13 8h-1.6"/></svg></span>
     </a>
     <nav class="nav" aria-label="Main">
       <a href="#about" data-i18n="nav_about">企劃</a>
