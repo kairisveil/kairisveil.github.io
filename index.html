@@ -539,8 +539,56 @@ footer { border-top: 1px solid var(--line); padding-block: 34px max(34px, env(sa
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; font-size: 0.82rem; color: var(--mute); }
 footer .brand { color: var(--pearl); }
 
+/* ---------- floating tools (back / share / top) ---------- */
+.fab {
+  position: fixed;
+  right: max(14px, env(safe-area-inset-right, 0px));
+  bottom: max(16px, calc(env(safe-area-inset-bottom, 0px) + 10px));
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.fab button {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--gold-lo);
+  border-radius: 50%;
+  background: var(--ink-a);
+  color: var(--gold-hi);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  transition: opacity .25s ease, transform .25s ease, background .2s ease, border-color .2s ease;
+}
+.fab button:hover { background: #1a1510; border-color: var(--gold); }
+.fab button[hidden] { display: none; }
+.fab svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.fab .to-top.off { opacity: 0; transform: translateY(8px); pointer-events: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: max(24px, calc(env(safe-area-inset-bottom, 0px) + 16px));
+  transform: translate(-50%, 10px);
+  z-index: 26;
+  padding: 9px 16px;
+  background: var(--ink-a);
+  border: 1px solid var(--gold-lo);
+  color: var(--gold-hi);
+  font-size: 0.86rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s ease, transform .25s ease;
+}
+.toast.on { opacity: 1; transform: translate(-50%, 0); }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .fab button, .toast { transition: none; }
 }
 </style>
 </head>
@@ -652,6 +700,10 @@ footer .brand { color: var(--pearl); }
             <p class="mini" data-i18n="lbl_rep">代表作</p>
             <ul><li><a href="https://linkco.re/nqDbfEEg" target="_blank" rel="noopener">Learned You Too Late ↗</a></li><li><a href="https://linkco.re/tBqeTq5g" target="_blank" rel="noopener">The Dress I Never Wore ↗</a></li><li><a href="https://linkco.re/nM1f4XdC" target="_blank" rel="noopener">I Let You Love Me Wrong ↗</a></li><li><a href="https://linkco.re/Spn0TGEC" target="_blank" rel="noopener">The Weight of Being Fine ↗</a></li><li><a href="https://linkco.re/EXe2qQ7r" target="_blank" rel="noopener">Back to the Burn ↗</a></li><li><a href="https://linkco.re/63mqTTmm" target="_blank" rel="noopener">BLACK ↗</a></li></ul>
           </div>
+          <div class="rep sns">
+            <p class="mini">SNS</p>
+            <ul><li><a href="https://www.instagram.com/kairisveil_annie/" target="_blank" rel="noopener">Instagram ↗</a></li><li><a href="https://www.threads.com/@kairisveil_annie" target="_blank" rel="noopener">Threads ↗</a></li></ul>
+          </div>
           <details class="more">
             <summary data-i18n="more_open">展開詳細資料</summary>
             <div class="more-body">
@@ -693,6 +745,10 @@ footer .brand { color: var(--pearl); }
             <p class="mini" data-i18n="lbl_rep">代表作</p>
             <ul><li><a href="https://linkco.re/e825aCMy" target="_blank" rel="noopener">秘密あかし ↗</a></li><li><a href="https://linkco.re/5AqnCv8z" target="_blank" rel="noopener">Before the Bell ↗</a></li><li><a href="https://linkco.re/VZbPnsFd" target="_blank" rel="noopener">三年日記 ↗</a></li><li><a href="https://linkco.re/a9TFAF0f" target="_blank" rel="noopener">ただいま ↗</a></li><li><a href="https://linkco.re/3SS473hM" target="_blank" rel="noopener">WHITE ↗</a></li></ul>
           </div>
+          <div class="rep sns">
+            <p class="mini">SNS</p>
+            <ul><li><a href="https://www.instagram.com/kairisveil_reina/" target="_blank" rel="noopener">Instagram ↗</a></li><li><a href="https://www.threads.com/@kairisveil_reina" target="_blank" rel="noopener">Threads ↗</a></li></ul>
+          </div>
           <details class="more">
             <summary data-i18n="more_open">展開詳細資料</summary>
             <div class="more-body">
@@ -733,6 +789,10 @@ footer .brand { color: var(--pearl); }
           <div class="rep">
             <p class="mini" data-i18n="lbl_rep">代表作</p>
             <ul><li><a href="https://linkco.re/99M6ZmZs" target="_blank" rel="noopener">點絳唇 ↗</a></li><li><a href="https://linkco.re/8cHufUPZ" target="_blank" rel="noopener">見字如面 ↗</a></li><li><a href="https://linkco.re/GpQEvaPx" target="_blank" rel="noopener">RED ↗</a></li></ul>
+          </div>
+          <div class="rep sns">
+            <p class="mini">SNS</p>
+            <ul><li><a href="https://www.instagram.com/kairisveil_liora/" target="_blank" rel="noopener">Instagram ↗</a></li><li><a href="https://www.threads.com/@kairisveil_liora" target="_blank" rel="noopener">Threads ↗</a></li></ul>
           </div>
           <details class="more">
             <summary data-i18n="more_open">展開詳細資料</summary>
@@ -1479,6 +1539,99 @@ footer .brand { color: var(--pearl); }
       }
     });
   }
+})();
+</script>
+<div class="fab" id="fab">
+  <button type="button" class="go-back" id="fab-back" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span class="sr" id="fab-back-l">返回上一頁</span>
+  </button>
+  <button type="button" class="share" id="fab-share">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 8l4-4 4 4"/><path d="M6 12v7a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-7"/></svg><span class="sr" id="fab-share-l">分享這個網站</span>
+  </button>
+  <button type="button" class="to-top off" id="fab-top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg><span class="sr" id="fab-top-l">回到最上方</span>
+  </button>
+</div>
+<div class="toast" id="fab-toast" role="status" aria-live="polite"></div>
+<script>
+(function () {
+  var L = {
+    zh: { back: "返回上一頁", share: "分享這個網站", top: "回到最上方", copied: "已複製網站連結", manual: "請長按網址列複製連結" },
+    ja: { back: "前のページに戻る", share: "このサイトをシェア", top: "ページの先頭へ", copied: "リンクをコピーしました", manual: "アドレスバーからリンクをコピーしてください" },
+    en: { back: "Go back", share: "Share this site", top: "Back to top", copied: "Link copied", manual: "Copy the link from the address bar" }
+  };
+  var root = document.documentElement;
+  var back = document.getElementById("fab-back");
+  var share = document.getElementById("fab-share");
+  var top = document.getElementById("fab-top");
+  var toast = document.getElementById("fab-toast");
+  var toastTimer;
+
+  function langKey() {
+    var l = (root.lang || "").toLowerCase();
+    if (l.indexOf("ja") === 0) return "ja";
+    if (l.indexOf("en") === 0) return "en";
+    return "zh";
+  }
+  function label() {
+    var t = L[langKey()];
+    [[back, "back", "fab-back-l"], [share, "share", "fab-share-l"], [top, "top", "fab-top-l"]].forEach(function (x) {
+      x[0].setAttribute("aria-label", t[x[1]]);
+      x[0].setAttribute("title", t[x[1]]);
+      document.getElementById(x[2]).textContent = t[x[1]];
+    });
+  }
+  label();
+  if (window.MutationObserver) new MutationObserver(label).observe(root, { attributes: true, attributeFilter: ["lang"] });
+
+  function calm() { return !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches); }
+  function say(key) {
+    toast.textContent = L[langKey()][key];
+    toast.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("on"); }, 2400);
+  }
+
+  /* In-page links replace the address instead of adding history,
+     so "back" leaves the site rather than jumping between sections. */
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var id = a.getAttribute("href").slice(1);
+    var el = id ? document.getElementById(id) : null;
+    if (!el) return;
+    e.preventDefault();
+    el.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" });
+    try { history.replaceState(null, "", location.pathname + location.search + "#" + id); } catch (err) {}
+  });
+
+  /* Back: only shown when this tab has a page to go back to. */
+  if (history.length > 1) back.hidden = false;
+  back.addEventListener("click", function () { history.back(); });
+
+  share.addEventListener("click", function () {
+    var url = location.origin + location.pathname + location.search;
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: url }).catch(function () {});
+      return;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { say("copied"); }, function () { say("manual"); });
+    } else {
+      say("manual");
+    }
+  });
+
+  function onScroll() {
+    var y = window.pageYOffset || root.scrollTop;
+    top.classList.toggle("off", y < 600);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  top.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: calm() ? "auto" : "smooth" });
+    try { history.replaceState(null, "", location.pathname + location.search); } catch (err) {}
+  });
 })();
 </script>
 </body>
